@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T13:41:25.694Z",
+  "generatedAt": "2026-11-29T21:54:34.901Z",
   "source": {
-    "commits": 2685,
-    "parsed": 2675,
+    "commits": 2720,
+    "parsed": 2710,
     "failed": 10,
     "comparedRuns": 72
   },
@@ -836,15 +836,15 @@
         "watchSec": 7200
       },
       "profile": "agresif",
-      "attempts": 25,
-      "ok": 24,
-      "watching": 5,
-      "boxes": 3,
-      "boxCoins": 12,
-      "hours": 0.85,
-      "boxesPer100": 12,
-      "boxesPerHour": 3.5,
-      "boxesPerSession": 0.13,
+      "attempts": 98,
+      "ok": 90,
+      "watching": 9,
+      "boxes": 22,
+      "boxCoins": 2863,
+      "hours": 3.81,
+      "boxesPer100": 22.45,
+      "boxesPerHour": 5.8,
+      "boxesPerSession": 0.24,
       "short": false
     }
   ],
@@ -853,15 +853,15 @@
       "name": "agresif | ara 2000ms, dk 4, oran 0.1, oda 12",
       "profile": "agresif",
       "runs": 40,
-      "attempts": 2684,
-      "ok": 2218,
+      "attempts": 2757,
+      "ok": 2284,
       "okRate": 83,
-      "boxes": 2350,
-      "boxCoins": 253728,
-      "boxesPer100": 87.56,
-      "boxesPerOk": 1.06,
-      "boxesPerHour": 16.1,
-      "avgWatching": 7
+      "boxes": 2369,
+      "boxCoins": 256579,
+      "boxesPer100": 85.93,
+      "boxesPerOk": 1.04,
+      "boxesPerHour": 15.9,
+      "avgWatching": 7.1
     },
     {
       "name": "agresif | ara 2000ms, dk 12, oran 0.3, oda 32",
@@ -936,30 +936,10 @@
   ],
   "hourly": {
     "commits": 400,
-    "boxes": 1206,
-    "hours": 74,
-    "avgPerHour": 16.3,
+    "boxes": 1099,
+    "hours": 72,
+    "avgPerHour": 15.3,
     "buckets": [
-      {
-        "hour": "2026-11-22T03",
-        "count": 12
-      },
-      {
-        "hour": "2026-11-22T04",
-        "count": 21
-      },
-      {
-        "hour": "2026-11-22T05",
-        "count": 36
-      },
-      {
-        "hour": "2026-11-22T06",
-        "count": 43
-      },
-      {
-        "hour": "2026-11-22T07",
-        "count": 14
-      },
       {
         "hour": "2026-11-22T13",
         "count": 8
@@ -1235,6 +1215,18 @@
       {
         "hour": "2026-11-29T12",
         "count": 3
+      },
+      {
+        "hour": "2026-11-29T13",
+        "count": 5
+      },
+      {
+        "hour": "2026-11-29T14",
+        "count": 6
+      },
+      {
+        "hour": "2026-11-29T15",
+        "count": 8
       }
     ]
   }
