@@ -1,33 +1,12 @@
 {
-  "generatedAt": "2026-12-01T07:10:54.192Z",
+  "generatedAt": "2026-12-02T04:51:46.872Z",
   "source": {
-    "commits": 2859,
-    "parsed": 2849,
+    "commits": 2906,
+    "parsed": 2896,
     "failed": 10,
-    "comparedRuns": 75
+    "comparedRuns": 76
   },
   "runs": [
-    {
-      "at": "2026-11-15T18:01:33.635Z",
-      "cfg": {
-        "rooms": 12,
-        "gap": 2000,
-        "starts": 4,
-        "probe": 0.1,
-        "watchSec": 7200
-      },
-      "profile": "agresif",
-      "attempts": 98,
-      "ok": 89,
-      "watching": 8,
-      "boxes": 91,
-      "boxCoins": 18293,
-      "hours": 3.9,
-      "boxesPer100": 92.86,
-      "boxesPerHour": 23.4,
-      "boxesPerSession": 1.02,
-      "short": false
-    },
     {
       "at": "2026-11-15T23:37:20.955Z",
       "cfg": {
@@ -846,22 +825,43 @@
       "boxesPerHour": 4.8,
       "boxesPerSession": 0.25,
       "short": false
+    },
+    {
+      "at": "2026-12-01T12:25:13.781Z",
+      "cfg": {
+        "rooms": 12,
+        "gap": 2000,
+        "starts": 4,
+        "probe": 0.1,
+        "watchSec": 7200
+      },
+      "profile": "agresif",
+      "attempts": 94,
+      "ok": 72,
+      "watching": 4,
+      "boxes": 28,
+      "boxCoins": 2378,
+      "hours": 3.88,
+      "boxesPer100": 29.79,
+      "boxesPerHour": 7.2,
+      "boxesPerSession": 0.39,
+      "short": false
     }
   ],
   "groups": [
     {
       "name": "agresif | ara 2000ms, dk 4, oran 0.1, oda 12",
       "profile": "agresif",
-      "runs": 43,
-      "attempts": 2951,
-      "ok": 2439,
-      "okRate": 83,
-      "boxes": 2413,
-      "boxCoins": 260870,
-      "boxesPer100": 81.77,
-      "boxesPerOk": 0.99,
-      "boxesPerHour": 15.1,
-      "avgWatching": 7
+      "runs": 44,
+      "attempts": 3045,
+      "ok": 2511,
+      "okRate": 82,
+      "boxes": 2441,
+      "boxCoins": 263248,
+      "boxesPer100": 80.16,
+      "boxesPerOk": 0.97,
+      "boxesPerHour": 14.9,
+      "avgWatching": 6.9
     },
     {
       "name": "agresif | ara 2000ms, dk 12, oran 0.3, oda 32",
@@ -936,9 +936,9 @@
   ],
   "hourly": {
     "commits": 400,
-    "boxes": 1065,
-    "hours": 74,
-    "avgPerHour": 14.4,
+    "boxes": 1093,
+    "hours": 78,
+    "avgPerHour": 14,
     "buckets": [
       {
         "hour": "2026-11-23T04",
@@ -1235,6 +1235,22 @@
       {
         "hour": "2026-11-30T23",
         "count": 2
+      },
+      {
+        "hour": "2026-12-01T12",
+        "count": 5
+      },
+      {
+        "hour": "2026-12-01T13",
+        "count": 5
+      },
+      {
+        "hour": "2026-12-01T14",
+        "count": 4
+      },
+      {
+        "hour": "2026-12-01T15",
+        "count": 14
       }
     ]
   }
