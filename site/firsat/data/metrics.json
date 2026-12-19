@@ -1,33 +1,12 @@
 {
-  "generatedAt": "2026-12-19T19:58:29.596Z",
+  "generatedAt": "2026-12-19T23:18:20.464Z",
   "source": {
-    "commits": 4481,
-    "parsed": 4471,
+    "commits": 4490,
+    "parsed": 4480,
     "failed": 10,
-    "comparedRuns": 110
+    "comparedRuns": 111
   },
   "runs": [
-    {
-      "at": "2026-11-29T00:52:23.287Z",
-      "cfg": {
-        "rooms": 12,
-        "gap": 2000,
-        "starts": 4,
-        "probe": 0.1,
-        "watchSec": 7200
-      },
-      "profile": "agresif",
-      "attempts": 36,
-      "ok": 29,
-      "watching": 7,
-      "boxes": 10,
-      "boxCoins": 654,
-      "hours": 3.76,
-      "boxesPer100": 27.78,
-      "boxesPerHour": 2.7,
-      "boxesPerSession": 0.34,
-      "short": false
-    },
     {
       "at": "2026-11-29T12:43:13.838Z",
       "cfg": {
@@ -839,12 +818,33 @@
       "attempts": 49,
       "ok": 42,
       "watching": 9,
-      "boxes": 78,
-      "boxCoins": 7506,
-      "hours": 3.73,
-      "boxesPer100": 159.18,
+      "boxes": 81,
+      "boxCoins": 8333,
+      "hours": 3.87,
+      "boxesPer100": 165.31,
       "boxesPerHour": 20.9,
-      "boxesPerSession": 1.86,
+      "boxesPerSession": 1.93,
+      "short": false
+    },
+    {
+      "at": "2026-12-19T22:37:00.621Z",
+      "cfg": {
+        "rooms": 12,
+        "gap": 2000,
+        "starts": 4,
+        "probe": 0.1,
+        "watchSec": 7200
+      },
+      "profile": "agresif",
+      "attempts": 7,
+      "ok": 6,
+      "watching": 4,
+      "boxes": 5,
+      "boxCoins": 27,
+      "hours": 0.52,
+      "boxesPer100": 71.43,
+      "boxesPerHour": 9.5,
+      "boxesPerSession": 0.83,
       "short": false
     }
   ],
@@ -852,13 +852,13 @@
     {
       "name": "agresif | ara 2000ms, dk 4, oran 0.1, oda 12",
       "profile": "agresif",
-      "runs": 78,
-      "attempts": 4998,
-      "ok": 4111,
+      "runs": 79,
+      "attempts": 5005,
+      "ok": 4117,
       "okRate": 82,
-      "boxes": 3478,
-      "boxCoins": 393416,
-      "boxesPer100": 69.59,
+      "boxes": 3486,
+      "boxCoins": 394270,
+      "boxesPer100": 69.65,
       "boxesPerOk": 0.85,
       "boxesPerHour": 11.8,
       "avgWatching": 6.7
@@ -936,30 +936,10 @@
   ],
   "hourly": {
     "commits": 400,
-    "boxes": 922,
-    "hours": 95,
-    "avgPerHour": 9.7,
+    "boxes": 846,
+    "hours": 92,
+    "avgPerHour": 9.2,
     "buckets": [
-      {
-        "hour": "2026-12-06T04",
-        "count": 4
-      },
-      {
-        "hour": "2026-12-06T05",
-        "count": 22
-      },
-      {
-        "hour": "2026-12-06T06",
-        "count": 18
-      },
-      {
-        "hour": "2026-12-06T07",
-        "count": 39
-      },
-      {
-        "hour": "2026-12-06T08",
-        "count": 2
-      },
       {
         "hour": "2026-12-06T16",
         "count": 9
@@ -1318,7 +1298,15 @@
       },
       {
         "hour": "2026-12-19T19",
-        "count": 30
+        "count": 33
+      },
+      {
+        "hour": "2026-12-19T22",
+        "count": 4
+      },
+      {
+        "hour": "2026-12-19T23",
+        "count": 2
       }
     ]
   }
