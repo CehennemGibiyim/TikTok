@@ -1,33 +1,12 @@
 {
-  "generatedAt": "2026-12-18T23:00:49.177Z",
+  "generatedAt": "2026-12-19T02:28:49.291Z",
   "source": {
-    "commits": 4343,
-    "parsed": 4333,
+    "commits": 4382,
+    "parsed": 4372,
     "failed": 10,
-    "comparedRuns": 107
+    "comparedRuns": 108
   },
   "runs": [
-    {
-      "at": "2026-11-27T23:47:31.507Z",
-      "cfg": {
-        "rooms": 12,
-        "gap": 2000,
-        "starts": 4,
-        "probe": 0.1,
-        "watchSec": 7200
-      },
-      "profile": "agresif",
-      "attempts": 96,
-      "ok": 80,
-      "watching": 10,
-      "boxes": 101,
-      "boxCoins": 13904,
-      "hours": 3.87,
-      "boxesPer100": 105.21,
-      "boxesPerHour": 26.1,
-      "boxesPerSession": 1.26,
-      "short": false
-    },
     {
       "at": "2026-11-28T05:02:32.571Z",
       "cfg": {
@@ -846,22 +825,43 @@
       "boxesPerHour": 19.5,
       "boxesPerSession": 2.45,
       "short": false
+    },
+    {
+      "at": "2026-12-18T23:12:48.166Z",
+      "cfg": {
+        "rooms": 12,
+        "gap": 2000,
+        "starts": 4,
+        "probe": 0.1,
+        "watchSec": 7200
+      },
+      "profile": "agresif",
+      "attempts": 88,
+      "ok": 75,
+      "watching": 12,
+      "boxes": 96,
+      "boxCoins": 17037,
+      "hours": 3.2,
+      "boxesPer100": 109.09,
+      "boxesPerHour": 30,
+      "boxesPerSession": 1.28,
+      "short": false
     }
   ],
   "groups": [
     {
       "name": "agresif | ara 2000ms, dk 4, oran 0.1, oda 12",
       "profile": "agresif",
-      "runs": 75,
-      "attempts": 4816,
-      "ok": 3959,
+      "runs": 76,
+      "attempts": 4904,
+      "ok": 4034,
       "okRate": 82,
-      "boxes": 3215,
-      "boxCoins": 357301,
-      "boxesPer100": 66.76,
-      "boxesPerOk": 0.81,
-      "boxesPerHour": 11.4,
-      "avgWatching": 6.6
+      "boxes": 3311,
+      "boxCoins": 374338,
+      "boxesPer100": 67.52,
+      "boxesPerOk": 0.82,
+      "boxesPerHour": 11.6,
+      "avgWatching": 6.7
     },
     {
       "name": "agresif | ara 2000ms, dk 12, oran 0.3, oda 32",
@@ -936,46 +936,10 @@
   ],
   "hourly": {
     "commits": 400,
-    "boxes": 771,
-    "hours": 101,
-    "avgPerHour": 7.6,
+    "boxes": 839,
+    "hours": 96,
+    "avgPerHour": 8.7,
     "buckets": [
-      {
-        "hour": "2026-12-04T11",
-        "count": 2
-      },
-      {
-        "hour": "2026-12-04T12",
-        "count": 1
-      },
-      {
-        "hour": "2026-12-04T13",
-        "count": 5
-      },
-      {
-        "hour": "2026-12-04T19",
-        "count": 1
-      },
-      {
-        "hour": "2026-12-04T20",
-        "count": 12
-      },
-      {
-        "hour": "2026-12-04T21",
-        "count": 3
-      },
-      {
-        "hour": "2026-12-04T22",
-        "count": 1
-      },
-      {
-        "hour": "2026-12-05T03",
-        "count": 2
-      },
-      {
-        "hour": "2026-12-05T04",
-        "count": 2
-      },
       {
         "hour": "2026-12-05T12",
         "count": 5
@@ -1343,6 +1307,22 @@
       {
         "hour": "2026-12-18T20",
         "count": 4
+      },
+      {
+        "hour": "2026-12-18T23",
+        "count": 38
+      },
+      {
+        "hour": "2026-12-19T00",
+        "count": 36
+      },
+      {
+        "hour": "2026-12-19T01",
+        "count": 15
+      },
+      {
+        "hour": "2026-12-19T02",
+        "count": 8
       }
     ]
   }
