@@ -1,19 +1,56 @@
 {
- "scannedAt": "2026-12-21T02:46:44.502Z",
+ "scannedAt": "2026-12-21T02:52:04.098Z",
  "runId": 1797821204465,
  "delivery": {
   "runId": 1797821204465,
-  "produced": 0,
-  "lastSeq": 0,
+  "produced": 1,
+  "lastSeq": 1,
   "duplicate": 0,
   "ntfyAttempts": 0,
   "ntfyOk": 0,
   "ntfyFail": 0,
   "ntfyFailSeqs": [],
-  "boxTimeBySeq": {},
-  "fileFromSeq": 0,
-  "fileSeqCount": 0,
+  "boxTimeBySeq": {
+   "1": 1797821524098
+  },
+  "fileFromSeq": 1,
+  "fileSeqCount": 1,
   "fileCap": 120
  },
- "boxes": []
+ "boxes": [
+  {
+   "id": "samat_abdiraimov-env-7721543422964157204",
+   "seq": 1,
+   "runId": 1797821204465,
+   "t": 1797821524098,
+   "username": "samat_abdiraimov",
+   "kind": "letter",
+   "coins": 0,
+   "boxName": "Zarf",
+   "businessType": 1,
+   "boxType": "",
+   "roomId": "7721557926980782869",
+   "shared": 0,
+   "participants": 0,
+   "viewers": 75,
+   "durationSec": 0,
+   "unpackAt": 0,
+   "availableAt": 1797821524098,
+   "hasWindow": false,
+   "opensAt": 1797821524098,
+   "expiresAt": 0,
+   "winnerSlots": 0,
+   "viewerCount": 75,
+   "participantCount": 0,
+   "ratioBasis": "winner_slots",
+   "chestType": "normal",
+   "bagLevel": 0,
+   "bagLevelKnown": false,
+   "bagMethod": 0,
+   "bagComment": "",
+   "participantStatus": "",
+   "eventLabel": "Zarf",
+   "sessionSec": 27
+  }
+ ]
 }
