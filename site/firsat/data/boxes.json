@@ -1,19 +1,56 @@
 {
- "scannedAt": "2026-12-27T03:00:09.619Z",
+ "scannedAt": "2026-12-27T03:09:34.497Z",
  "runId": 1798340409587,
  "delivery": {
   "runId": 1798340409587,
-  "produced": 0,
-  "lastSeq": 0,
+  "produced": 1,
+  "lastSeq": 1,
   "duplicate": 0,
   "ntfyAttempts": 0,
   "ntfyOk": 0,
   "ntfyFail": 0,
   "ntfyFailSeqs": [],
-  "boxTimeBySeq": {},
-  "fileFromSeq": 0,
-  "fileSeqCount": 0,
+  "boxTimeBySeq": {
+   "1": 1798340974496
+  },
+  "fileFromSeq": 1,
+  "fileSeqCount": 1,
   "fileCap": 120
  },
- "boxes": []
+ "boxes": [
+  {
+   "id": "dobleff_f-env-7723786631631145735",
+   "seq": 1,
+   "runId": 1798340409587,
+   "t": 1798340974496,
+   "username": "dobleff_f",
+   "kind": "letter",
+   "coins": 1,
+   "boxName": "Zarf",
+   "businessType": 21,
+   "boxType": "",
+   "roomId": "7723790481850649345",
+   "shared": 1,
+   "participants": 0,
+   "viewers": 3790,
+   "durationSec": 299,
+   "unpackAt": 1798341273000,
+   "availableAt": 1798341273000,
+   "hasWindow": true,
+   "opensAt": 1798341273000,
+   "expiresAt": 0,
+   "winnerSlots": 1,
+   "viewerCount": 3790,
+   "participantCount": 0,
+   "ratioBasis": "winner_slots",
+   "chestType": "normal",
+   "bagLevel": 0,
+   "bagLevelKnown": false,
+   "bagMethod": 0,
+   "bagComment": "",
+   "participantStatus": "",
+   "eventLabel": "Zarf",
+   "sessionSec": 323
+  }
+ ]
 }
