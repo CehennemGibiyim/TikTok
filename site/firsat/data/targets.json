@@ -1,20 +1,11 @@
 {
  "note": "Taranacak adresler. Keşif kendi bulduklarını buraya ekler; elle eklenenler korunur.",
- "probeRatio": 0.25,
+ "probeRatio": 0.2,
  "probeStats": {
-  "sessions": 13,
+  "sessions": 18,
   "withBox": 3
  },
  "probeHistory": [
-  {
-   "at": 1798728526472,
-   "from": 25,
-   "to": 20,
-   "probeRate": 25,
-   "hotRate": 100,
-   "sessions": 8,
-   "boxSessions": 2
-  },
   {
    "at": 1798729355711,
    "from": 20,
@@ -365,10 +356,18 @@
    "hotRate": null,
    "sessions": 8,
    "boxSessions": 3
+  },
+  {
+   "at": 1798891330638,
+   "from": 25,
+   "to": 20,
+   "probeRate": 0,
+   "hotRate": null,
+   "sessions": 8,
+   "boxSessions": 0
   }
  ],
  "boxHourly": {
-  "499643": 2,
   "499644": 46,
   "499645": 44,
   "499646": 25,
@@ -394,10 +393,10 @@
   "499683": 31,
   "499684": 37,
   "499690": 1,
-  "499691": 40
+  "499691": 40,
+  "499692": 2
  },
  "watchHourly": {
-  "499643": 8,
   "499644": 11,
   "499645": 9,
   "499646": 8,
@@ -426,7 +425,8 @@
   "499683": 10,
   "499684": 12,
   "499690": 1,
-  "499691": 8
+  "499691": 8,
+  "499692": 9
  },
  "boxMinuteDays": {
   "2026-12-27": {
@@ -539,18 +539,18 @@
   },
   "2027-01-02": {
    "boxMinutes": [
-    7,
-    12,
+    8,
+    13,
     7,
     6,
     7,
     108
    ],
    "watchMin": [
-    86.8082,
-    85.14901666666667,
-    84.15561666666666,
-    25.00043333333334,
+    91.8082,
+    90.14901666666667,
+    89.15561666666666,
+    25.000466666666675,
     23.215183333333332,
     993.7146499999999
    ]
@@ -562,7 +562,7 @@
   "regions": {},
   "failed": []
  },
- "updatedAt": "2027-01-02T12:01:02.632Z",
+ "updatedAt": "2027-01-02T12:06:28.279Z",
  "targets": [
   {
    "username": "haris",
@@ -875,9 +875,9 @@
    "lastWatchedAt": 1797832014699,
    "addedAt": 1794721634030,
    "lastSeenLiveAt": 1798351436486,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nawid.ehsani",
@@ -1190,9 +1190,9 @@
    "lastWatchedAt": 1796535028208,
    "addedAt": 1794721234361,
    "lastSeenLiveAt": 1798757692239,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "hanysha_18",
@@ -1442,9 +1442,9 @@
    "lastWatchedAt": 1794754211345,
    "addedAt": 1794720773437,
    "lastSeenLiveAt": 1798691315784,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "carmattas",
@@ -1589,9 +1589,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794720560050,
    "lastSeenLiveAt": 1798757692239,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jessica_ttc",
@@ -1757,9 +1757,9 @@
    "lastWatchedAt": 1798887788011,
    "addedAt": 1794720397894,
    "lastSeenLiveAt": 1798888153328,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 1,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "aleexamaria",
@@ -2072,9 +2072,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794720216166,
    "lastSeenLiveAt": 1794892686244,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "xamu_30",
@@ -3542,9 +3542,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794718775107,
    "lastSeenLiveAt": 1795504272120,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ismrity34",
@@ -4004,9 +4004,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794717877329,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "daisy_dew4",
@@ -4340,9 +4340,9 @@
    "lastWatchedAt": 1797825293766,
    "addedAt": 1794717110230,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "superstars1434",
@@ -4508,9 +4508,9 @@
    "lastWatchedAt": 1795580136725,
    "addedAt": 1794716958686,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "waqas_mahay_0001",
@@ -4529,9 +4529,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794716928542,
    "lastSeenLiveAt": 1797102053040,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "s_h_a_d_o_w94",
@@ -4781,9 +4781,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794716557600,
    "lastSeenLiveAt": 1795044920911,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "paulbadr0",
@@ -4802,9 +4802,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794716494994,
    "lastSeenLiveAt": 1796870078225,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 8,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mr..sodu",
@@ -4865,9 +4865,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794716241881,
    "lastSeenLiveAt": 1798689423612,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "columbuuss",
@@ -4907,9 +4907,9 @@
    "lastWatchedAt": 1794742714506,
    "addedAt": 1794716241882,
    "lastSeenLiveAt": 1798351706230,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "johnny.bl3m",
@@ -4949,9 +4949,9 @@
    "lastWatchedAt": 1798808614828,
    "addedAt": 1794716181351,
    "lastSeenLiveAt": 1798804526132,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 1,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mynameis0296",
@@ -5075,9 +5075,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794715974088,
    "lastSeenLiveAt": 1796870078225,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kbrasays",
@@ -5159,9 +5159,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794715602892,
    "lastSeenLiveAt": 1798861132774,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kwatkpin9dm",
@@ -5243,9 +5243,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794715480546,
    "lastSeenLiveAt": 1798688619613,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ruthinhacavalcante",
@@ -5264,9 +5264,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794715462161,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kingdrakeovo",
@@ -5306,9 +5306,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794715357716,
    "lastSeenLiveAt": 1798766531465,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "giulia_rampini1",
@@ -5390,9 +5390,9 @@
    "lastWatchedAt": 1794801309204,
    "addedAt": 1794715234968,
    "lastSeenLiveAt": 1795324502906,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ritchel0723",
@@ -5495,9 +5495,9 @@
    "lastWatchedAt": 1797825076520,
    "addedAt": 1794714992647,
    "lastSeenLiveAt": 1798858379953,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "zwijgie.zwijgrecht",
@@ -5516,9 +5516,9 @@
    "lastWatchedAt": 1795924372255,
    "addedAt": 1794714932062,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "zeyoffline0",
@@ -5705,9 +5705,9 @@
    "lastWatchedAt": 1798668825410,
    "addedAt": 1794714473721,
    "lastSeenLiveAt": 1798863579308,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 2,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "darlinghernandez502",
@@ -5726,9 +5726,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794714197116,
    "lastSeenLiveAt": 1794881494080,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tina.ch.224",
@@ -5747,9 +5747,9 @@
    "lastWatchedAt": 1798086686193,
    "addedAt": 1794714136543,
    "lastSeenLiveAt": 1798861962337,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 2,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "amaamp_",
@@ -5852,9 +5852,9 @@
    "lastWatchedAt": 1794896880727,
    "addedAt": 1794714015172,
    "lastSeenLiveAt": 1798841735026,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "5stardynastyvisions",
@@ -5894,9 +5894,9 @@
    "lastWatchedAt": 1794979199167,
    "addedAt": 1794713829235,
    "lastSeenLiveAt": 1798832336997,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "auguste_kontaut",
@@ -5915,9 +5915,9 @@
    "lastWatchedAt": 1794807559823,
    "addedAt": 1794713829235,
    "lastSeenLiveAt": 1794972030089,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "cracka_82",
@@ -6062,9 +6062,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794713077875,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "aktivulyaa",
@@ -6230,9 +6230,9 @@
    "lastWatchedAt": 1794716850010,
    "addedAt": 1794712306014,
    "lastSeenLiveAt": 1798858379953,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "claudiahuanca09",
@@ -6314,9 +6314,9 @@
    "lastWatchedAt": 1794713601631,
    "addedAt": 1794712094092,
    "lastSeenLiveAt": 1797358786242,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "abdullahlive545",
@@ -6461,9 +6461,9 @@
    "lastWatchedAt": 1794719869104,
    "addedAt": 1794711075123,
    "lastSeenLiveAt": 1797292357054,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 8,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "javiyaris",
@@ -6524,9 +6524,9 @@
    "lastWatchedAt": 1794713251017,
    "addedAt": 1794710685764,
    "lastSeenLiveAt": 1798815509819,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "merenguito503m",
@@ -6566,9 +6566,9 @@
    "lastWatchedAt": 1794712235105,
    "addedAt": 1794710685764,
    "lastSeenLiveAt": 1798347935664,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "namsai799",
@@ -6902,9 +6902,9 @@
    "lastWatchedAt": 1794712664315,
    "addedAt": 1794710121386,
    "lastSeenLiveAt": 1798835843006,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "madalina1319_",
@@ -7028,9 +7028,9 @@
    "lastWatchedAt": 1794722003278,
    "addedAt": 1794709907560,
    "lastSeenLiveAt": 1794938820706,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tefff00",
@@ -7112,9 +7112,9 @@
    "lastWatchedAt": 1795494784029,
    "addedAt": 1794709514614,
    "lastSeenLiveAt": 1798689423611,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "karinaalfaro9",
@@ -7175,9 +7175,9 @@
    "lastWatchedAt": 1795654763040,
    "addedAt": 1794709433080,
    "lastSeenLiveAt": 1795496452743,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jaque66777i1",
@@ -7217,9 +7217,9 @@
    "lastWatchedAt": 1794770100258,
    "addedAt": 1794709433080,
    "lastSeenLiveAt": 1795006760791,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 2,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "verosha.miu",
@@ -7238,9 +7238,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794709359490,
    "lastSeenLiveAt": 1798678022750,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "king4worldwide",
@@ -7259,9 +7259,9 @@
    "lastWatchedAt": 1794717197301,
    "addedAt": 1794709359490,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "k_man_big_g",
@@ -7364,9 +7364,9 @@
    "lastWatchedAt": 1795624805335,
    "addedAt": 1794709225587,
    "lastSeenLiveAt": 1795622034579,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rosesugar4",
@@ -7406,9 +7406,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794709074950,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sary.palacios4",
@@ -7532,9 +7532,9 @@
    "lastWatchedAt": 1794711159058,
    "addedAt": 1794708829525,
    "lastSeenLiveAt": 1794709141819,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 8,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ihuda125",
@@ -7616,9 +7616,9 @@
    "lastWatchedAt": 1798232290557,
    "addedAt": 1794708767010,
    "lastSeenLiveAt": 1798842538829,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kimberline50",
@@ -7637,9 +7637,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794708706724,
    "lastSeenLiveAt": 1798689423611,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 2,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "geovanapassione",
@@ -7763,9 +7763,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794708372115,
    "lastSeenLiveAt": 1794709141819,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "vaal.99",
@@ -7910,9 +7910,9 @@
    "lastWatchedAt": 1794795346696,
    "addedAt": 1794708004084,
    "lastSeenLiveAt": 1798860031537,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "arta.nababan4",
@@ -8057,9 +8057,9 @@
    "lastWatchedAt": 1798428801874,
    "addedAt": 1794707728951,
    "lastSeenLiveAt": 1798861132774,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "abdullatef_laifan",
@@ -8099,9 +8099,9 @@
    "lastWatchedAt": 1794717909960,
    "addedAt": 1794707668558,
    "lastSeenLiveAt": 1797562843675,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 10,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": ".dylann7",
@@ -8246,9 +8246,9 @@
    "lastWatchedAt": 1794801313384,
    "addedAt": 1794707302348,
    "lastSeenLiveAt": 1798757692239,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sexyy0032",
@@ -8309,9 +8309,9 @@
    "lastWatchedAt": 1797600815493,
    "addedAt": 1794707118174,
    "lastSeenLiveAt": 1798685360608,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "soyjessy6f",
@@ -8414,9 +8414,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794706843417,
    "lastSeenLiveAt": 1795413375244,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jviroo_",
@@ -8519,9 +8519,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794706629112,
    "lastSeenLiveAt": 1795462375087,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 11,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mayzhepsykholoh",
@@ -8813,9 +8813,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794706170521,
    "lastSeenLiveAt": 1795296705902,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "caizer316",
@@ -8834,9 +8834,9 @@
    "lastWatchedAt": 1794712991062,
    "addedAt": 1794706076946,
    "lastSeenLiveAt": 1798346556661,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "blyskotka95",
@@ -8897,9 +8897,9 @@
    "lastWatchedAt": 1796440104396,
    "addedAt": 1794706013296,
    "lastSeenLiveAt": 1798857836043,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "always_unlxcky",
@@ -8939,9 +8939,9 @@
    "lastWatchedAt": 1794712724928,
    "addedAt": 1794705891351,
    "lastSeenLiveAt": 1794706627984,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sh.sadullaeva7",
@@ -8981,9 +8981,9 @@
    "lastWatchedAt": 1795247573770,
    "addedAt": 1794705891351,
    "lastSeenLiveAt": 1797286040592,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "04krastii",
@@ -9044,9 +9044,9 @@
    "lastWatchedAt": 1794807488433,
    "addedAt": 1794705708545,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "vaneesssaaaa2",
@@ -9086,9 +9086,9 @@
    "lastWatchedAt": 1794724067468,
    "addedAt": 1794705526725,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "20china21",
@@ -9191,9 +9191,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794705434268,
    "lastSeenLiveAt": 1796870078225,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "peralesovando",
@@ -9338,9 +9338,9 @@
    "lastWatchedAt": 1794743027631,
    "addedAt": 1794705161197,
    "lastSeenLiveAt": 1798863848631,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 1,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "lamama2enfants",
@@ -9422,9 +9422,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794705100750,
    "lastSeenLiveAt": 1794970030466,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "isabelaguilar3_07",
@@ -9464,9 +9464,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794705070621,
    "lastSeenLiveAt": 1794978969506,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ookwel.p",
@@ -9485,9 +9485,9 @@
    "lastWatchedAt": 1798077227677,
    "addedAt": 1794704949563,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mirella_art",
@@ -9695,9 +9695,9 @@
    "lastWatchedAt": 1794789404685,
    "addedAt": 1794704706245,
    "lastSeenLiveAt": 1795999165907,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "www.tiktok.com.ch36",
@@ -9716,9 +9716,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794704645296,
    "lastSeenLiveAt": 1794706627984,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "official_queensari",
@@ -9800,9 +9800,9 @@
    "lastWatchedAt": 1794789700548,
    "addedAt": 1794704584236,
    "lastSeenLiveAt": 1797290463824,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "haasanzxc.2",
@@ -9821,9 +9821,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794704584236,
    "lastSeenLiveAt": 1798842807661,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "boryniecpatryklive",
@@ -9926,9 +9926,9 @@
    "lastWatchedAt": 1798603522538,
    "addedAt": 1794704427859,
    "lastSeenLiveAt": 1798858655984,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kovalivska0",
@@ -9968,9 +9968,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794704307076,
    "lastSeenLiveAt": 1798860584816,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "paikounsimbaya",
@@ -10031,9 +10031,9 @@
    "lastWatchedAt": 1798858964524,
    "addedAt": 1794704307076,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "chinolaubmw",
@@ -10178,9 +10178,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794704031879,
    "lastSeenLiveAt": 1794706627984,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "don_doni86",
@@ -10304,9 +10304,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794703848085,
    "lastSeenLiveAt": 1797886328016,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 2,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "essalhamdulillah",
@@ -10346,9 +10346,9 @@
    "lastWatchedAt": 1796441972980,
    "addedAt": 1794703787729,
    "lastSeenLiveAt": 1796870078225,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mariavinix",
@@ -10640,9 +10640,9 @@
    "lastWatchedAt": 1798249256693,
    "addedAt": 1794703328663,
    "lastSeenLiveAt": 1798852599052,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_rina_bae",
@@ -10724,9 +10724,9 @@
    "lastWatchedAt": 1795114675606,
    "addedAt": 1794703235959,
    "lastSeenLiveAt": 1798851501464,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dxtlivee",
@@ -10744,10 +10744,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 0,
    "addedAt": 1794703235959,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "kamilya_999",
@@ -10787,9 +10787,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794703235959,
    "lastSeenLiveAt": 1794973445400,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "slunispeeddating",
@@ -10829,9 +10829,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794703174408,
    "lastSeenLiveAt": 1796588851725,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "blondehihello_",
@@ -11018,9 +11018,9 @@
    "lastWatchedAt": 1794717225225,
    "addedAt": 1794702807427,
    "lastSeenLiveAt": 1798832876269,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "angy__joonie",
@@ -11081,9 +11081,9 @@
    "lastWatchedAt": 1794794080472,
    "addedAt": 1794702777214,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "bairesbaires85",
@@ -11375,9 +11375,9 @@
    "lastWatchedAt": 1798851759714,
    "addedAt": 1794702504811,
    "lastSeenLiveAt": 1798858379953,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sheryl.rajput1",
@@ -11480,9 +11480,9 @@
    "lastWatchedAt": 1794749978585,
    "addedAt": 1794702257534,
    "lastSeenLiveAt": 1798860859827,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ematv_12_",
@@ -11501,9 +11501,9 @@
    "lastWatchedAt": 1794723458448,
    "addedAt": 1794702257534,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ella878204",
@@ -11690,9 +11690,9 @@
    "lastWatchedAt": 1794789413273,
    "addedAt": 1794702134520,
    "lastSeenLiveAt": 1798210724100,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "call.mesofiii",
@@ -11732,9 +11732,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794701969685,
    "lastSeenLiveAt": 1798670044033,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "reine_davina",
@@ -11774,9 +11774,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794701969685,
    "lastSeenLiveAt": 1794703834482,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "zamartunes",
@@ -12425,9 +12425,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794700735055,
    "lastSeenLiveAt": 1794701337088,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "o.d.i07",
@@ -12635,9 +12635,9 @@
    "lastWatchedAt": 1798396293677,
    "addedAt": 1794700466770,
    "lastSeenLiveAt": 1798830985245,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mrmike2912",
@@ -12677,9 +12677,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794700404935,
    "lastSeenLiveAt": 0,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jessy_uk777",
@@ -12698,9 +12698,9 @@
    "lastWatchedAt": 1794714311572,
    "addedAt": 1794700404935,
    "lastSeenLiveAt": 1794701337088,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "imyoursonya",
@@ -12740,9 +12740,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794700237523,
    "lastSeenLiveAt": 1798852599052,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "zayan_fxpro",
@@ -12824,9 +12824,9 @@
    "lastWatchedAt": 1794774204562,
    "addedAt": 1794700190201,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tinusik99",
@@ -12929,9 +12929,9 @@
    "lastWatchedAt": 1797726994760,
    "addedAt": 1794700075135,
    "lastSeenLiveAt": 1798775408702,
-   "lastPollAt": 1798890844153,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890964153
+   "nextPollAt": 1798891504311
   },
   {
    "username": ".domenicodicarlo",
@@ -12950,9 +12950,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794700075135,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890844153,
-   "offlineChecks": 4,
-   "nextPollAt": 1798890964153
+   "lastPollAt": 1798891384311,
+   "offlineChecks": 5,
+   "nextPollAt": 1798905784311
   },
   {
    "username": "tumorochito299",
@@ -15701,9 +15701,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794694079941,
    "lastSeenLiveAt": 1794771554313,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "see_ress",
@@ -15953,9 +15953,9 @@
    "lastWatchedAt": 1795894113952,
    "addedAt": 1794693925194,
    "lastSeenLiveAt": 1798684808004,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sander_ssson",
@@ -16625,9 +16625,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794693125393,
    "lastSeenLiveAt": 1798689964594,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "7feff",
@@ -17507,9 +17507,9 @@
    "lastWatchedAt": 1797549224414,
    "addedAt": 1794690982069,
    "lastSeenLiveAt": 1798855069821,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "harang526",
@@ -18305,9 +18305,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794689207317,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 1,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "231mal",
@@ -18430,10 +18430,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 0,
    "addedAt": 1794688965154,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "yovicruz543",
@@ -18872,9 +18872,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794688044039,
    "lastSeenLiveAt": 1798717336174,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ketycostaa",
@@ -19355,9 +19355,9 @@
    "lastWatchedAt": 1794810468795,
    "addedAt": 1794687366573,
    "lastSeenLiveAt": 1798858379953,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "seifdragon.dz",
@@ -19921,10 +19921,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1797541446952,
    "addedAt": 1794686265055,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "gaimarjvashvili19",
@@ -20090,9 +20090,9 @@
    "lastWatchedAt": 1798113557443,
    "addedAt": 1794685772435,
    "lastSeenLiveAt": 1798859206516,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "iambobekaracsonyova",
@@ -20678,9 +20678,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794684638893,
    "lastSeenLiveAt": 1798858655984,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "user55613932508397",
@@ -21854,9 +21854,9 @@
    "lastWatchedAt": 1797616649442,
    "addedAt": 1794682257973,
    "lastSeenLiveAt": 1798854795510,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "fahad.m1980",
@@ -22945,10 +22945,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1796510065373,
    "addedAt": 1794675759067,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "op.porpor",
@@ -23807,9 +23807,9 @@
    "lastWatchedAt": 1795757865438,
    "addedAt": 1794674385084,
    "lastSeenLiveAt": 1798854249138,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ono0202",
@@ -23975,9 +23975,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794674200589,
    "lastSeenLiveAt": 1798687535950,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "madina._osh",
@@ -25235,9 +25235,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794672502568,
    "lastSeenLiveAt": 1798855069821,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "muskankhanal094",
@@ -25991,9 +25991,9 @@
    "lastWatchedAt": 1798380521089,
    "addedAt": 1794671595701,
    "lastSeenLiveAt": 1798853148751,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "capcapchouchou",
@@ -26326,10 +26326,10 @@
    "lastBoxAt": 1798721417052,
    "lastWatchedAt": 1798891094529,
    "addedAt": 1794671156234,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "maahpestana",
@@ -26494,10 +26494,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 0,
    "addedAt": 1794670944703,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "ntrlk3x7",
@@ -27040,10 +27040,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1797153299367,
    "addedAt": 1794670110660,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "q_mariana0",
@@ -27272,9 +27272,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794669759433,
    "lastSeenLiveAt": 1798757692239,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "bjnunuchannel",
@@ -27439,10 +27439,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1794770068522,
    "addedAt": 1794669467713,
-   "lastSeenLiveAt": 1798227413294,
-   "lastPollAt": 1798744070489,
-   "offlineChecks": 10,
-   "nextPollAt": 1798974470489
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
+   "offlineChecks": 0,
+   "nextPollAt": 1798891414310
   },
   {
    "username": "katerina.mitsou21",
@@ -27608,9 +27608,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794669437594,
    "lastSeenLiveAt": 1798853701779,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "littledean01",
@@ -27776,9 +27776,9 @@
    "lastWatchedAt": 1798392766571,
    "addedAt": 1794669009891,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "gawiitheone",
@@ -27902,9 +27902,9 @@
    "lastWatchedAt": 1795884163251,
    "addedAt": 1794668749065,
    "lastSeenLiveAt": 1798832876269,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "salimamedova7",
@@ -28049,9 +28049,9 @@
    "lastWatchedAt": 1797851994344,
    "addedAt": 1794668573649,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "pagli_pro_live",
@@ -28322,9 +28322,9 @@
    "lastWatchedAt": 1798633634496,
    "addedAt": 1794667879861,
    "lastSeenLiveAt": 1798669521271,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "yellow18183",
@@ -28616,9 +28616,9 @@
    "lastWatchedAt": 1797821499890,
    "addedAt": 1794667548522,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "hnsw8d7",
@@ -29414,9 +29414,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794652338272,
    "lastSeenLiveAt": 1798804526132,
-   "lastPollAt": 1798890574715,
-   "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "lastPollAt": 1798891384311,
+   "offlineChecks": 6,
+   "nextPollAt": 1798920184311
   },
   {
    "username": "princeworldezeebunafo",
@@ -29519,9 +29519,9 @@
    "lastWatchedAt": 1798027186727,
    "addedAt": 1794652155673,
    "lastSeenLiveAt": 1798689151664,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tyroneteee",
@@ -29750,9 +29750,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794651233794,
    "lastSeenLiveAt": 1798854795510,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "devoramundos_oficial",
@@ -29792,9 +29792,9 @@
    "lastWatchedAt": 1798636124354,
    "addedAt": 1794651172126,
    "lastSeenLiveAt": 1798774870716,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "www.1ik1ok.com",
@@ -30044,9 +30044,9 @@
    "lastWatchedAt": 1794900105709,
    "addedAt": 1794650232366,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 1,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "viktoriaaaaaaaaaa29",
@@ -30275,9 +30275,9 @@
    "lastWatchedAt": 1795070578701,
    "addedAt": 1794649616335,
    "lastSeenLiveAt": 1798771914796,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "drenica.drenas42",
@@ -30842,9 +30842,9 @@
    "lastWatchedAt": 1798633642341,
    "addedAt": 1794648120286,
    "lastSeenLiveAt": 1798835306996,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "harisfarmer2",
@@ -30947,9 +30947,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794647189937,
    "lastSeenLiveAt": 1798840122399,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "bahar06.27",
@@ -31199,9 +31199,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794646759525,
    "lastSeenLiveAt": 1798804526133,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "bakpapier",
@@ -31283,9 +31283,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794646729374,
    "lastSeenLiveAt": 1798768147308,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "biflouisback",
@@ -31367,9 +31367,9 @@
    "lastWatchedAt": 1798060766713,
    "addedAt": 1794646609915,
    "lastSeenLiveAt": 1798776745866,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "chu7hocmon",
@@ -31409,9 +31409,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794646549443,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "2kittykiss",
@@ -31430,9 +31430,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794646549443,
    "lastSeenLiveAt": 1798804526133,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "umi__xp",
@@ -31472,9 +31472,9 @@
    "lastWatchedAt": 1797536030262,
    "addedAt": 1794646486601,
    "lastSeenLiveAt": 1798890844152,
-   "lastPollAt": 1798891114819,
-   "offlineChecks": 1,
-   "nextPollAt": 1798892014819
+   "lastPollAt": 1798891384310,
+   "offlineChecks": 2,
+   "nextPollAt": 1798893184310
   },
   {
    "username": "leira1.019",
@@ -31514,9 +31514,9 @@
    "lastWatchedAt": 1796531097477,
    "addedAt": 1794646426332,
    "lastSeenLiveAt": 1798832336997,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "joseevgg",
@@ -31681,10 +31681,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 0,
    "addedAt": 1794646268348,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "glendyqueen5",
@@ -31850,9 +31850,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794646095193,
    "lastSeenLiveAt": 1798851780139,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "uzukjemalaaa",
@@ -32438,9 +32438,9 @@
    "lastWatchedAt": 1798729178566,
    "addedAt": 1794645418226,
    "lastSeenLiveAt": 1798837979968,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "melisaamed2121",
@@ -32732,9 +32732,9 @@
    "lastWatchedAt": 1798510999052,
    "addedAt": 1794629932560,
    "lastSeenLiveAt": 1798757692239,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mixupbossja",
@@ -32795,9 +32795,9 @@
    "lastWatchedAt": 1798837630615,
    "addedAt": 1794629872276,
    "lastSeenLiveAt": 1798840660003,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "qalban_birgamiz__7713",
@@ -32816,9 +32816,9 @@
    "lastWatchedAt": 1794723873347,
    "addedAt": 1794629790585,
    "lastSeenLiveAt": 1798757692239,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "insta.krista",
@@ -33509,9 +33509,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794628625893,
    "lastSeenLiveAt": 1798858379953,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "xtine_819",
@@ -34181,9 +34181,9 @@
    "lastWatchedAt": 1794900485338,
    "addedAt": 1794627280328,
    "lastSeenLiveAt": 1798858655984,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nadiatrigo",
@@ -34622,9 +34622,9 @@
    "lastWatchedAt": 1798772627818,
    "addedAt": 1794626120523,
    "lastSeenLiveAt": 1798777282054,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kigyosjenny",
@@ -34748,9 +34748,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794625877729,
    "lastSeenLiveAt": 1795050308761,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "karunashr",
@@ -34769,9 +34769,9 @@
    "lastWatchedAt": 1794939137246,
    "addedAt": 1794625729098,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kami2498",
@@ -34874,9 +34874,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794625603924,
    "lastSeenLiveAt": 1795051346404,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "anastasiiaxx1",
@@ -34937,9 +34937,9 @@
    "lastWatchedAt": 1798680064398,
    "addedAt": 1794625453073,
    "lastSeenLiveAt": 1798853428277,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "gigiamoremio",
@@ -35126,9 +35126,9 @@
    "lastWatchedAt": 1798078288873,
    "addedAt": 1794625055359,
    "lastSeenLiveAt": 1798858655984,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "el.de.primera",
@@ -35273,9 +35273,9 @@
    "lastWatchedAt": 1797818291100,
    "addedAt": 1794624506938,
    "lastSeenLiveAt": 1798686986884,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "thesarahshiva",
@@ -35294,9 +35294,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794624446421,
    "lastSeenLiveAt": 1798768147308,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "babygirl.naomi",
@@ -35420,9 +35420,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794623927828,
    "lastSeenLiveAt": 1798772184044,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "daigrejalives",
@@ -35525,9 +35525,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794623502605,
    "lastSeenLiveAt": 1798670044032,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "pechenka.y",
@@ -35987,9 +35987,9 @@
    "lastWatchedAt": 1796520669005,
    "addedAt": 1794622893886,
    "lastSeenLiveAt": 1798685099750,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rossich13",
@@ -36071,9 +36071,9 @@
    "lastWatchedAt": 1798161045319,
    "addedAt": 1794622773329,
    "lastSeenLiveAt": 1798858930969,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "alexander_alvarez2001",
@@ -36197,9 +36197,9 @@
    "lastWatchedAt": 1797765525965,
    "addedAt": 1794622562434,
    "lastSeenLiveAt": 1798852599052,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "hardy_dude",
@@ -36239,9 +36239,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794622562434,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "elixwesss",
@@ -36806,9 +36806,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794621286066,
    "lastSeenLiveAt": 1795048256897,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "our_turn_to_win",
@@ -36890,9 +36890,9 @@
    "lastWatchedAt": 1798315588522,
    "addedAt": 1794621195199,
    "lastSeenLiveAt": 1798680727815,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "368_ramin",
@@ -36974,9 +36974,9 @@
    "lastWatchedAt": 1796001891994,
    "addedAt": 1794621165041,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "silvana12.01",
@@ -37541,9 +37541,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794620273231,
    "lastSeenLiveAt": 1795234839222,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "elturkofficial",
@@ -37562,9 +37562,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794620212967,
    "lastSeenLiveAt": 1798855343160,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sophimurcia",
@@ -37667,9 +37667,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794620152195,
    "lastSeenLiveAt": 1798858379953,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tatanapelnej",
@@ -37730,9 +37730,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794619999724,
    "lastSeenLiveAt": 1798858930969,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "blanca_us",
@@ -37814,9 +37814,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794619695956,
    "lastSeenLiveAt": 1798670044032,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mshmsh13.2",
@@ -37877,9 +37877,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794619387884,
    "lastSeenLiveAt": 1798852599052,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "vixviii27",
@@ -37898,9 +37898,9 @@
    "lastWatchedAt": 1797560278830,
    "addedAt": 1794619387884,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "andre_shevchik",
@@ -37961,9 +37961,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794619297628,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "larshendrikegede",
@@ -38129,9 +38129,9 @@
    "lastWatchedAt": 1797731989758,
    "addedAt": 1794619113986,
    "lastSeenLiveAt": 1798771914796,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "verybeka",
@@ -38297,9 +38297,9 @@
    "lastWatchedAt": 1796001688838,
    "addedAt": 1794618902944,
    "lastSeenLiveAt": 1798683172156,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "alena_lebed",
@@ -38423,9 +38423,9 @@
    "lastWatchedAt": 1794777122485,
    "addedAt": 1794618659943,
    "lastSeenLiveAt": 1798852054101,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dianita905.7",
@@ -38675,9 +38675,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794618292737,
    "lastSeenLiveAt": 1798683443171,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "matapatoos",
@@ -38801,9 +38801,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794618017472,
    "lastSeenLiveAt": 1798855069821,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "djfrosty0",
@@ -39095,9 +39095,9 @@
    "lastWatchedAt": 1794720797626,
    "addedAt": 1794617683380,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "cash_77700",
@@ -39200,9 +39200,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794617433652,
    "lastSeenLiveAt": 1795213471183,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "victorlunardii",
@@ -39389,9 +39389,9 @@
    "lastWatchedAt": 1798808338829,
    "addedAt": 1794617234218,
    "lastSeenLiveAt": 1798804526133,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "turan_aze_041",
@@ -39725,9 +39725,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794616941043,
    "lastSeenLiveAt": 1795319596862,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "joo.marcos.joo.jo6",
@@ -39746,9 +39746,9 @@
    "lastWatchedAt": 1795891373252,
    "addedAt": 1794616880511,
    "lastSeenLiveAt": 1798853148751,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "altynai.jeenbaeva",
@@ -39809,9 +39809,9 @@
    "lastWatchedAt": 1796511059895,
    "addedAt": 1794616880511,
    "lastSeenLiveAt": 1796523283970,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "caesar.el.tio",
@@ -39851,9 +39851,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794616880511,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mariana.0h",
@@ -39935,9 +39935,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794616734059,
    "lastSeenLiveAt": 1798832606893,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "miky..tu..toxico...12",
@@ -39977,9 +39977,9 @@
    "lastWatchedAt": 1797289584372,
    "addedAt": 1794616734059,
    "lastSeenLiveAt": 1797292357054,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "footballysis_001",
@@ -40187,9 +40187,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794616502973,
    "lastSeenLiveAt": 1798776745866,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ingrislapatrona3",
@@ -40607,9 +40607,9 @@
    "lastWatchedAt": 1794616781344,
    "addedAt": 1794616210941,
    "lastSeenLiveAt": 1798858930969,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "pranasnickus",
@@ -40691,9 +40691,9 @@
    "lastWatchedAt": 1795322786310,
    "addedAt": 1794610761411,
    "lastSeenLiveAt": 1797896355009,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 11,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "valentina_m2910",
@@ -40901,9 +40901,9 @@
    "lastWatchedAt": 1797986752464,
    "addedAt": 1794610456670,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dunsin0la",
@@ -41279,9 +41279,9 @@
    "lastWatchedAt": 1798633340628,
    "addedAt": 1794610120555,
    "lastSeenLiveAt": 1798815509818,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kiingasara",
@@ -41363,9 +41363,9 @@
    "lastWatchedAt": 1798156394898,
    "addedAt": 1794610060181,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "a._bogdanovich_",
@@ -41531,9 +41531,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794609935193,
    "lastSeenLiveAt": 1797159988479,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "so_in_luxembourg",
@@ -41657,9 +41657,9 @@
    "lastWatchedAt": 1794838405897,
    "addedAt": 1794609814361,
    "lastSeenLiveAt": 1798685636135,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "aliyevan11",
@@ -41699,9 +41699,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794609814361,
    "lastSeenLiveAt": 1798840660003,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sheisfisayo_",
@@ -41783,9 +41783,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794609693598,
    "lastSeenLiveAt": 1796616347720,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "orxansubhan",
@@ -42056,9 +42056,9 @@
    "lastWatchedAt": 1795823460420,
    "addedAt": 1794609480005,
    "lastSeenLiveAt": 1796512868436,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "luckyspicy55",
@@ -42119,9 +42119,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794609419334,
    "lastSeenLiveAt": 1798839318512,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tthdorinaa",
@@ -42161,9 +42161,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794609357050,
    "lastSeenLiveAt": 1794688799860,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "olya.belyavskayaa",
@@ -42266,9 +42266,9 @@
    "lastWatchedAt": 1796421355049,
    "addedAt": 1794609205574,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "3robi_ab",
@@ -42455,9 +42455,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794609145064,
    "lastSeenLiveAt": 1798682900593,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "losgonzalez_lgnz",
@@ -42581,9 +42581,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794609021964,
    "lastSeenLiveAt": 1798838250299,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "niiksa._",
@@ -42644,9 +42644,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794608840396,
    "lastSeenLiveAt": 1796861079753,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "phoenix_officiel2",
@@ -42959,9 +42959,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794608716744,
    "lastSeenLiveAt": 1798772992010,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "venera__007",
@@ -42980,9 +42980,9 @@
    "lastWatchedAt": 1797640187433,
    "addedAt": 1794608716744,
    "lastSeenLiveAt": 1798854795510,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "gurgenovnaa",
@@ -43316,9 +43316,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794608412321,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "emdahms",
@@ -43568,9 +43568,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794608165448,
    "lastSeenLiveAt": 1798679647274,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "riyanahmed301_",
@@ -43652,9 +43652,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794608104576,
    "lastSeenLiveAt": 1798838522609,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "faqatsiz32",
@@ -43820,9 +43820,9 @@
    "lastWatchedAt": 1798333808178,
    "addedAt": 1794608044227,
    "lastSeenLiveAt": 1798852599052,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "happy_werka",
@@ -43883,9 +43883,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794607983768,
    "lastSeenLiveAt": 1798858379953,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "oi.sa8",
@@ -43946,9 +43946,9 @@
    "lastWatchedAt": 1797289965808,
    "addedAt": 1794607983768,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_natalja..._",
@@ -44093,9 +44093,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794607768124,
    "lastSeenLiveAt": 1798668462399,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dorotea.xo",
@@ -44471,9 +44471,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794607403141,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tahababiin",
@@ -44912,9 +44912,9 @@
    "lastWatchedAt": 1798060668612,
    "addedAt": 1794606495306,
    "lastSeenLiveAt": 1798833946170,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "deivisx69",
@@ -45311,9 +45311,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794605608237,
    "lastSeenLiveAt": 1794624425756,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "15081984_.do",
@@ -45395,9 +45395,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794605556752,
    "lastSeenLiveAt": 1798840122399,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rickyelalemancubano",
@@ -45542,9 +45542,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794605119599,
    "lastSeenLiveAt": 1798834229746,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "slaylisea",
@@ -45689,9 +45689,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794604815108,
    "lastSeenLiveAt": 1798835306996,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rycerzlukasz",
@@ -45710,9 +45710,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794604753752,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dudi_dudis",
@@ -45752,9 +45752,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794604630618,
    "lastSeenLiveAt": 1798765455324,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "elmeloo",
@@ -45815,9 +45815,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794604570105,
    "lastSeenLiveAt": 1798680727815,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "shaxre_bonu_",
@@ -45857,9 +45857,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794604537589,
    "lastSeenLiveAt": 1798678563114,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ne_kurite2",
@@ -46004,9 +46004,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794604355134,
    "lastSeenLiveAt": 1798853148751,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sk_rr1",
@@ -46340,9 +46340,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794603437868,
    "lastSeenLiveAt": 1795109430619,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "lamarchacontinua",
@@ -46381,10 +46381,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1796326465058,
    "addedAt": 1794603195510,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "mr.roarrrrr",
@@ -46550,9 +46550,9 @@
    "lastWatchedAt": 1798037189283,
    "addedAt": 1794602952391,
    "lastSeenLiveAt": 1798757692240,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ninofeliz0609",
@@ -46718,9 +46718,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794602739469,
    "lastSeenLiveAt": 1798837714851,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mr.h007_",
@@ -47012,9 +47012,9 @@
    "lastWatchedAt": 1795883644239,
    "addedAt": 1794602038685,
    "lastSeenLiveAt": 1798836112823,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "juliennelk",
@@ -47054,9 +47054,9 @@
    "lastWatchedAt": 1798641411986,
    "addedAt": 1794601917213,
    "lastSeenLiveAt": 1798669255717,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "juliar.ristow",
@@ -47096,9 +47096,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794601856628,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "irreparablebiscuit",
@@ -47159,9 +47159,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794601581083,
    "lastSeenLiveAt": 1798839586319,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "neyisbay",
@@ -47327,9 +47327,9 @@
    "lastWatchedAt": 1798315518989,
    "addedAt": 1794601184846,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "romee658",
@@ -47558,9 +47558,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794600421719,
    "lastSeenLiveAt": 1794681919718,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "unc.inc0",
@@ -47579,9 +47579,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794600421719,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "itsmedo92",
@@ -47789,9 +47789,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794600115731,
    "lastSeenLiveAt": 1795746527961,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "teodoraavukoviic",
@@ -47915,9 +47915,9 @@
    "lastWatchedAt": 1798630364824,
    "addedAt": 1794599993163,
    "lastSeenLiveAt": 1798831795544,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "faqeergull460",
@@ -47978,9 +47978,9 @@
    "lastWatchedAt": 1794770591289,
    "addedAt": 1794599842482,
    "lastSeenLiveAt": 1798833676321,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "marasuloova",
@@ -47999,9 +47999,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794599781676,
    "lastSeenLiveAt": 1798835306996,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "coryjevdet",
@@ -48209,9 +48209,9 @@
    "lastWatchedAt": 1797361580355,
    "addedAt": 1794599446748,
    "lastSeenLiveAt": 1798839854500,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "gromov.sasha",
@@ -48293,9 +48293,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794599295005,
    "lastSeenLiveAt": 1798757692240,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "julijasunshine",
@@ -48314,9 +48314,9 @@
    "lastWatchedAt": 1798812038778,
    "addedAt": 1794599233606,
    "lastSeenLiveAt": 1798804526132,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ahmedali1116",
@@ -48608,9 +48608,9 @@
    "lastWatchedAt": 1795235034929,
    "addedAt": 1794598927694,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "alee_xandraaaa",
@@ -48755,9 +48755,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794598806084,
    "lastSeenLiveAt": 1798840393243,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "leo7787smile",
@@ -48860,9 +48860,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794598709961,
    "lastSeenLiveAt": 1798835575438,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "iriskaaaa02",
@@ -49217,9 +49217,9 @@
    "lastWatchedAt": 1798834538642,
    "addedAt": 1794597823689,
    "lastSeenLiveAt": 1798835306996,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "shil_gh",
@@ -49406,9 +49406,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794597547142,
    "lastSeenLiveAt": 1798832336997,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nick202627",
@@ -49826,9 +49826,9 @@
    "lastWatchedAt": 1795894289696,
    "addedAt": 1794595417294,
    "lastSeenLiveAt": 1798834770476,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tc.habang",
@@ -49889,9 +49889,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794595356796,
    "lastSeenLiveAt": 1798832606893,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jasminbabygirl1",
@@ -50099,9 +50099,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794595175664,
    "lastSeenLiveAt": 1798833676321,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rorojawad12",
@@ -50225,9 +50225,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794595052997,
    "lastSeenLiveAt": 1798837979969,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dodoresmi01",
@@ -50414,9 +50414,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794594744668,
    "lastSeenLiveAt": 1798853428277,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "hn.16thag6",
@@ -50834,9 +50834,9 @@
    "lastWatchedAt": 1798057606103,
    "addedAt": 1794594142766,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kingrije1",
@@ -50854,10 +50854,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1795969515107,
    "addedAt": 1794594012899,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "josecito0359",
@@ -50876,9 +50876,9 @@
    "lastWatchedAt": 1798832539265,
    "addedAt": 1794593952183,
    "lastSeenLiveAt": 1798832876269,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "pochapo20",
@@ -50960,9 +50960,9 @@
    "lastWatchedAt": 1795417879944,
    "addedAt": 1794593889609,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tiagogrilaoficial01",
@@ -51002,9 +51002,9 @@
    "lastWatchedAt": 1797859649708,
    "addedAt": 1794593829203,
    "lastSeenLiveAt": 1798838783412,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kalush.official",
@@ -51233,9 +51233,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794593406296,
    "lastSeenLiveAt": 1798775137882,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nuranahamidova_",
@@ -51337,10 +51337,10 @@
    "lastBoxAt": 1798294855564,
    "lastWatchedAt": 1798292434179,
    "addedAt": 1794593253585,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "simona.chivari",
@@ -51401,9 +51401,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794593132887,
    "lastSeenLiveAt": 1797291539063,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dyhq0jnkle5f3",
@@ -51590,9 +51590,9 @@
    "lastWatchedAt": 1795005174403,
    "addedAt": 1794592916376,
    "lastSeenLiveAt": 1798757692240,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "yasmineelbaramawy",
@@ -51926,9 +51926,9 @@
    "lastWatchedAt": 1798345320471,
    "addedAt": 1794592491320,
    "lastSeenLiveAt": 1798853148751,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rulifestyle",
@@ -51947,9 +51947,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794592430894,
    "lastSeenLiveAt": 1798832065361,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dr_marjonaa",
@@ -52031,9 +52031,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794592308580,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "anna35201",
@@ -52387,10 +52387,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1794970475267,
    "addedAt": 1794591666909,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "bebongne199x",
@@ -52430,9 +52430,9 @@
    "lastWatchedAt": 1798833277553,
    "addedAt": 1794591606604,
    "lastSeenLiveAt": 1798833676321,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "fakyou898",
@@ -52808,9 +52808,9 @@
    "lastWatchedAt": 1798330241132,
    "addedAt": 1794591239245,
    "lastSeenLiveAt": 1798346281472,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "parijanastm",
@@ -52933,10 +52933,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1794799681470,
    "addedAt": 1794591029711,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384310,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414310
   },
   {
    "username": "princess98113",
@@ -53249,9 +53249,9 @@
    "lastWatchedAt": 1798887497618,
    "addedAt": 1794590627341,
    "lastSeenLiveAt": 1798887616201,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nellaazka2",
@@ -53291,9 +53291,9 @@
    "lastWatchedAt": 1795887247844,
    "addedAt": 1794590564985,
    "lastSeenLiveAt": 1798835306996,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nathbillion3",
@@ -53648,9 +53648,9 @@
    "lastWatchedAt": 1798373384581,
    "addedAt": 1794590020385,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mizhgona_o7",
@@ -53774,9 +53774,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794589897740,
    "lastSeenLiveAt": 1797355498626,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "lovelee465",
@@ -53879,9 +53879,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794589783017,
    "lastSeenLiveAt": 1796448675776,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 11,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jimmysora",
@@ -54026,9 +54026,9 @@
    "lastWatchedAt": 1798375860766,
    "addedAt": 1794589622207,
    "lastSeenLiveAt": 1798863848631,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 1,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nikoadek",
@@ -54047,9 +54047,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794589622207,
    "lastSeenLiveAt": 1798842269696,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "1p1.1.1.1",
@@ -54194,9 +54194,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794589440972,
    "lastSeenLiveAt": 1794597182054,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 2,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "faisalalabbas",
@@ -54425,9 +54425,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794588801509,
    "lastSeenLiveAt": 1798766261370,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "anthonygoncalves52",
@@ -54446,9 +54446,9 @@
    "lastWatchedAt": 1796578699483,
    "addedAt": 1794588801509,
    "lastSeenLiveAt": 1798841196747,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "spencerofficial_",
@@ -54509,9 +54509,9 @@
    "lastWatchedAt": 1795011448599,
    "addedAt": 1794588677989,
    "lastSeenLiveAt": 1798210724101,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "queenproclivity",
@@ -54635,9 +54635,9 @@
    "lastWatchedAt": 1796802050953,
    "addedAt": 1794588587405,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
-   "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "lastPollAt": 1798891384310,
+   "offlineChecks": 1,
+   "nextPollAt": 1798892284310
   },
   {
    "username": "efendi.42",
@@ -54698,9 +54698,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794588587405,
    "lastSeenLiveAt": 1795296705903,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "qq_773",
@@ -54760,10 +54760,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1795323547303,
    "addedAt": 1794588434113,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384311,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414311
   },
   {
    "username": "shadealzakoot",
@@ -54782,9 +54782,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794588313064,
    "lastSeenLiveAt": 1798757692240,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jovy02272022",
@@ -54992,9 +54992,9 @@
    "lastWatchedAt": 1797864794080,
    "addedAt": 1794587854546,
    "lastSeenLiveAt": 1798839586319,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "unlucky.cyaa_",
@@ -55034,9 +55034,9 @@
    "lastWatchedAt": 1795111703864,
    "addedAt": 1794587670374,
    "lastSeenLiveAt": 1798833414980,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "igor737direktor",
@@ -55076,9 +55076,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794587545933,
    "lastSeenLiveAt": 1795916441900,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 2,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "coco_mi19",
@@ -55097,9 +55097,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794587545933,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dexkoh.sgt66y",
@@ -55118,9 +55118,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794587485149,
    "lastSeenLiveAt": 1796482061642,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_dantas02",
@@ -55265,9 +55265,9 @@
    "lastWatchedAt": 1796583229796,
    "addedAt": 1794587331950,
    "lastSeenLiveAt": 1798834770476,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kkydsnts",
@@ -55412,9 +55412,9 @@
    "lastWatchedAt": 1794904041198,
    "addedAt": 1794587208271,
    "lastSeenLiveAt": 1798837457240,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "fang11233",
@@ -55475,9 +55475,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794587147203,
    "lastSeenLiveAt": 1798727457349,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "saes511",
@@ -55538,9 +55538,9 @@
    "lastWatchedAt": 1795894964299,
    "addedAt": 1794587086193,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sara__junm",
@@ -55601,9 +55601,9 @@
    "lastWatchedAt": 1796801726254,
    "addedAt": 1794587025237,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kvetakdva",
@@ -55622,9 +55622,9 @@
    "lastWatchedAt": 1798838151253,
    "addedAt": 1794587025237,
    "lastSeenLiveAt": 1798838522609,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nexus2283",
@@ -55643,9 +55643,9 @@
    "lastWatchedAt": 1794946692194,
    "addedAt": 1794587025237,
    "lastSeenLiveAt": 1798834770476,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "fatboyrhymer305",
@@ -55727,9 +55727,9 @@
    "lastWatchedAt": 1795393260281,
    "addedAt": 1794586840649,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_____won",
@@ -55769,9 +55769,9 @@
    "lastWatchedAt": 1796128452106,
    "addedAt": 1794586810198,
    "lastSeenLiveAt": 1798833145480,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nhunggmitt",
@@ -55979,9 +55979,9 @@
    "lastWatchedAt": 1796013479155,
    "addedAt": 1794586595828,
    "lastSeenLiveAt": 1798773798801,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "king1979fa",
@@ -56021,9 +56021,9 @@
    "lastWatchedAt": 1798351458850,
    "addedAt": 1794586414542,
    "lastSeenLiveAt": 1798860310748,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ting_1108",
@@ -56168,9 +56168,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794586261226,
    "lastSeenLiveAt": 1798832336997,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "gelyncarcallas",
@@ -56315,9 +56315,9 @@
    "lastWatchedAt": 1798242339399,
    "addedAt": 1794586140509,
    "lastSeenLiveAt": 1798856460004,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jiujiu5299",
@@ -56336,9 +56336,9 @@
    "lastWatchedAt": 1798469061867,
    "addedAt": 1794586089039,
    "lastSeenLiveAt": 1798815509818,
-   "lastPollAt": 1798890574715,
-   "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "lastPollAt": 1798891384311,
+   "offlineChecks": 6,
+   "nextPollAt": 1798920184311
   },
   {
    "username": "jaborromeo",
@@ -56546,9 +56546,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794585808429,
    "lastSeenLiveAt": 1796442656121,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tina.tiantian",
@@ -56588,9 +56588,9 @@
    "lastWatchedAt": 1797460096385,
    "addedAt": 1794585808429,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "endgamesold",
@@ -56735,9 +56735,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794585530025,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "pakojennifer_",
@@ -56756,9 +56756,9 @@
    "lastWatchedAt": 1795118479581,
    "addedAt": 1794585530025,
    "lastSeenLiveAt": 1798833414980,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "miabella42",
@@ -56777,9 +56777,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794585469693,
    "lastSeenLiveAt": 1798830711713,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "macedex__",
@@ -56819,9 +56819,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794585469693,
    "lastSeenLiveAt": 1798804526133,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "muaydreams",
@@ -56840,9 +56840,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794585406763,
    "lastSeenLiveAt": 1796577575505,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nanonan236",
@@ -56966,9 +56966,9 @@
    "lastWatchedAt": 1795886963724,
    "addedAt": 1794585089393,
    "lastSeenLiveAt": 1798223142949,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ainveill0110",
@@ -57113,9 +57113,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794584693729,
    "lastSeenLiveAt": 1798862224499,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 2,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "inevitable307",
@@ -57302,9 +57302,9 @@
    "lastWatchedAt": 1795012388739,
    "addedAt": 1794584182188,
    "lastSeenLiveAt": 1795044920909,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "r.i.pkaringoji",
@@ -57365,9 +57365,9 @@
    "lastWatchedAt": 1798049991610,
    "addedAt": 1794584138855,
    "lastSeenLiveAt": 1798837979969,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "icon.c7",
@@ -57428,9 +57428,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794583928046,
    "lastSeenLiveAt": 1796658476482,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 11,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "luiycami",
@@ -57554,9 +57554,9 @@
    "lastWatchedAt": 1795753700335,
    "addedAt": 1794583826892,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "eugeniaup",
@@ -57575,9 +57575,9 @@
    "lastWatchedAt": 1797279345802,
    "addedAt": 1794583826892,
    "lastSeenLiveAt": 1798757692240,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mumu_1114",
@@ -57659,9 +57659,9 @@
    "lastWatchedAt": 1795827120289,
    "addedAt": 1794583794458,
    "lastSeenLiveAt": 1796224205835,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "lancepnd",
@@ -57680,9 +57680,9 @@
    "lastWatchedAt": 1794583838144,
    "addedAt": 1794583656454,
    "lastSeenLiveAt": 1798830711712,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "itsjatti21",
@@ -57722,9 +57722,9 @@
    "lastWatchedAt": 1794584164508,
    "addedAt": 1794583656454,
    "lastSeenLiveAt": 1798681000809,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_realtalk_",
@@ -57953,9 +57953,9 @@
    "lastWatchedAt": 1794742783595,
    "addedAt": 1794583147243,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "legends.never.die.2",
@@ -58121,9 +58121,9 @@
    "lastWatchedAt": 1794582454852,
    "addedAt": 1794582331084,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "gageyounglegend",
@@ -58247,9 +58247,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794581804986,
    "lastSeenLiveAt": 1795189269011,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "szebroza",
@@ -58310,9 +58310,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794581744593,
    "lastSeenLiveAt": 1798775675388,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "bogdankreeq.by",
@@ -58394,9 +58394,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794581439860,
    "lastSeenLiveAt": 1798833414980,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "chicoled",
@@ -58520,9 +58520,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794581030261,
    "lastSeenLiveAt": 1795393440310,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ymingyi0123",
@@ -58541,9 +58541,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794581030261,
    "lastSeenLiveAt": 1794581350232,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dganjah_offgrid",
@@ -58709,9 +58709,9 @@
    "lastWatchedAt": 1798745274229,
    "addedAt": 1794580666530,
    "lastSeenLiveAt": 1798769493949,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "wickedlove87",
@@ -58793,9 +58793,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794580520441,
    "lastSeenLiveAt": 1794699674429,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "1baileysgoatfarm",
@@ -58961,9 +58961,9 @@
    "lastWatchedAt": 1794580592344,
    "addedAt": 1794579944153,
    "lastSeenLiveAt": 1797421441692,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "woodymaher",
@@ -59003,9 +59003,9 @@
    "lastWatchedAt": 1798601397220,
    "addedAt": 1794579944153,
    "lastSeenLiveAt": 1798860031538,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "magygoncalves",
@@ -59234,9 +59234,9 @@
    "lastWatchedAt": 1797552897453,
    "addedAt": 1794579334727,
    "lastSeenLiveAt": 1798767073469,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "summer07092018",
@@ -59255,9 +59255,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794579334727,
    "lastSeenLiveAt": 1794580636151,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "muchen1004",
@@ -59318,9 +59318,9 @@
    "lastWatchedAt": 1798830692503,
    "addedAt": 1794579211650,
    "lastSeenLiveAt": 1798832876269,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nant.si.si.soe1",
@@ -59339,9 +59339,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794579151137,
    "lastSeenLiveAt": 1798686455725,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "xaviermolijn",
@@ -59360,9 +59360,9 @@
    "lastWatchedAt": 1794842003463,
    "addedAt": 1794579030181,
    "lastSeenLiveAt": 1798815509818,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "redwoman660",
@@ -59528,9 +59528,9 @@
    "lastWatchedAt": 1794841709942,
    "addedAt": 1794578731307,
    "lastSeenLiveAt": 1798833946170,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "angel.nila000",
@@ -59549,9 +59549,9 @@
    "lastWatchedAt": 1798841811701,
    "addedAt": 1794578731307,
    "lastSeenLiveAt": 1798842003958,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kj30017",
@@ -59633,9 +59633,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794578550190,
    "lastSeenLiveAt": 1794578994115,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "lina_ahma",
@@ -59738,9 +59738,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794578366448,
    "lastSeenLiveAt": 1797517263408,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "user467894789",
@@ -59843,9 +59843,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794578151185,
    "lastSeenLiveAt": 1798597573773,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "starboyrasheed",
@@ -60116,9 +60116,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794577632206,
    "lastSeenLiveAt": 1794979514431,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 1,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sisoy__starlin",
@@ -60242,9 +60242,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794577481109,
    "lastSeenLiveAt": 1798804526133,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "qweng._.don",
@@ -60263,9 +60263,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794577419464,
    "lastSeenLiveAt": 1798853148751,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "laliii826",
@@ -60305,9 +60305,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794577358195,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "irismagdalena40",
@@ -60389,9 +60389,9 @@
    "lastWatchedAt": 1796138928168,
    "addedAt": 1794577298950,
    "lastSeenLiveAt": 1798778086054,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_alexander_888_",
@@ -60557,9 +60557,9 @@
    "lastWatchedAt": 1795004175414,
    "addedAt": 1794577015052,
    "lastSeenLiveAt": 1798234840786,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "1crocodile51",
@@ -60683,9 +60683,9 @@
    "lastWatchedAt": 1798379751626,
    "addedAt": 1794576892525,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "celineseejore",
@@ -60725,9 +60725,9 @@
    "lastWatchedAt": 1798724638912,
    "addedAt": 1794576829939,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "captaindingoo",
@@ -60809,9 +60809,9 @@
    "lastWatchedAt": 1794576644102,
    "addedAt": 1794576640509,
    "lastSeenLiveAt": 1798683172157,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "daniazizii",
@@ -60830,9 +60830,9 @@
    "lastWatchedAt": 1794576648406,
    "addedAt": 1794576640509,
    "lastSeenLiveAt": 1798326596741,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "faada_bull",
@@ -61061,9 +61061,9 @@
    "lastWatchedAt": 1794576584510,
    "addedAt": 1794575908860,
    "lastSeenLiveAt": 1794576270141,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 1,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "totaa_59",
@@ -61103,9 +61103,9 @@
    "lastWatchedAt": 1794576616376,
    "addedAt": 1794575843181,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "majedr36",
@@ -61229,9 +61229,9 @@
    "lastWatchedAt": 1794575766727,
    "addedAt": 1794575581989,
    "lastSeenLiveAt": 1794974565295,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mikmooka95",
@@ -61355,9 +61355,9 @@
    "lastWatchedAt": 1798439562921,
    "addedAt": 1794575172471,
    "lastSeenLiveAt": 1798852874310,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "bnedr.87",
@@ -61460,9 +61460,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794574881820,
    "lastSeenLiveAt": 1795004626874,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "almiasa2",
@@ -61565,9 +61565,9 @@
    "lastWatchedAt": 1795501710176,
    "addedAt": 1794574635369,
    "lastSeenLiveAt": 1796522753681,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 8,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "watch.me.4ever",
@@ -61628,9 +61628,9 @@
    "lastWatchedAt": 1794574956522,
    "addedAt": 1794574338508,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sonia.tecsila",
@@ -61691,9 +61691,9 @@
    "lastWatchedAt": 1794575232173,
    "addedAt": 1794574338508,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "aaaaaaaaaa22333",
@@ -61712,9 +61712,9 @@
    "lastWatchedAt": 1794574948724,
    "addedAt": 1794574287253,
    "lastSeenLiveAt": 1795462375088,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 10,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ravneetsinghrv",
@@ -61753,10 +61753,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1794574764705,
    "addedAt": 1794574180035,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384311,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414311
   },
   {
    "username": "totaaa109",
@@ -61838,9 +61838,9 @@
    "lastWatchedAt": 1794574625736,
    "addedAt": 1794573900560,
    "lastSeenLiveAt": 1798804526133,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "totof_singer",
@@ -61943,9 +61943,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794573681742,
    "lastSeenLiveAt": 1794616533075,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ways.of.john",
@@ -62048,9 +62048,9 @@
    "lastWatchedAt": 1794574238717,
    "addedAt": 1794573530523,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "cleverrioolservice",
@@ -62069,9 +62069,9 @@
    "lastWatchedAt": 1794574275925,
    "addedAt": 1794573530523,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
-   "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "lastPollAt": 1798891384311,
+   "offlineChecks": 5,
+   "nextPollAt": 1798905784311
   },
   {
    "username": "romarfitness_",
@@ -62258,9 +62258,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794573167388,
    "lastSeenLiveAt": 1796137034987,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 11,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "juneplum_09",
@@ -62321,9 +62321,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794573167388,
    "lastSeenLiveAt": 1798841196747,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "captainzimofficialpage",
@@ -62426,9 +62426,9 @@
    "lastWatchedAt": 1798375712244,
    "addedAt": 1794573027698,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "hebamohamedabbas8",
@@ -62552,9 +62552,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794572816121,
    "lastSeenLiveAt": 1796523283970,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "anu_forever7",
@@ -62573,9 +62573,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794572816121,
    "lastSeenLiveAt": 1798775939825,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "maherzain1433",
@@ -62594,9 +62594,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794572604242,
    "lastSeenLiveAt": 1794832028891,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "xolivutxilk",
@@ -62846,9 +62846,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794572240710,
    "lastSeenLiveAt": 1794575615377,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "samiah835",
@@ -62888,9 +62888,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794572150235,
    "lastSeenLiveAt": 1795001449085,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "lxmb._.flore",
@@ -63056,9 +63056,9 @@
    "lastWatchedAt": 1797733094794,
    "addedAt": 1794571967711,
    "lastSeenLiveAt": 1798853148751,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rupa9926",
@@ -63140,9 +63140,9 @@
    "lastWatchedAt": 1798249280788,
    "addedAt": 1794571888921,
    "lastSeenLiveAt": 1798687260039,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ssc.ave.x",
@@ -63245,9 +63245,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794571605299,
    "lastSeenLiveAt": 1798859479481,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "eukarysandreinamu8",
@@ -63539,9 +63539,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794571143960,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "batlisttt",
@@ -63602,9 +63602,9 @@
    "lastWatchedAt": 1795004520344,
    "addedAt": 1794571083605,
    "lastSeenLiveAt": 1798853701779,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "youlin110",
@@ -63665,9 +63665,9 @@
    "lastWatchedAt": 1797591988186,
    "addedAt": 1794571010000,
    "lastSeenLiveAt": 1798843614629,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tolyasoloma2",
@@ -63770,9 +63770,9 @@
    "lastWatchedAt": 1798510759171,
    "addedAt": 1794570960876,
    "lastSeenLiveAt": 1798687809425,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "szwagierkaqueen",
@@ -63790,10 +63790,10 @@
    "lastBoxAt": 1798632400817,
    "lastWatchedAt": 1798630877083,
    "addedAt": 1794570960876,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384311,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414311
   },
   {
    "username": "emma_nuel0074",
@@ -63812,9 +63812,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794570876046,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dawlat416",
@@ -63833,9 +63833,9 @@
    "lastWatchedAt": 1798837672905,
    "addedAt": 1794570876046,
    "lastSeenLiveAt": 1798843884878,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "__jt_8",
@@ -63938,9 +63938,9 @@
    "lastWatchedAt": 1795012394408,
    "addedAt": 1794570851871,
    "lastSeenLiveAt": 1795240242681,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "blondaa09",
@@ -64022,9 +64022,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794570782890,
    "lastSeenLiveAt": 0,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "zx_milli",
@@ -64064,9 +64064,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794570720782,
    "lastSeenLiveAt": 1798864909664,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 1,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "vladxr",
@@ -64463,9 +64463,9 @@
    "lastWatchedAt": 1794570169777,
    "addedAt": 1794570163126,
    "lastSeenLiveAt": 1798804526133,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "chellemichii",
@@ -64505,9 +64505,9 @@
    "lastWatchedAt": 1794570434247,
    "addedAt": 1794570088327,
    "lastSeenLiveAt": 1798683986401,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "smarika_ishu",
@@ -64547,9 +64547,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794569989140,
    "lastSeenLiveAt": 1797102053041,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "prityyy107",
@@ -64589,9 +64589,9 @@
    "lastWatchedAt": 1798772506193,
    "addedAt": 1794569989140,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jonnyopazzz1980",
@@ -64631,9 +64631,9 @@
    "lastWatchedAt": 1794575043484,
    "addedAt": 1794569929102,
    "lastSeenLiveAt": 1794575615377,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "danieelavera",
@@ -64714,10 +64714,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1794570007306,
    "addedAt": 1794569929102,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384311,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414311
   },
   {
    "username": "vikinginvik",
@@ -64736,9 +64736,9 @@
    "lastWatchedAt": 1794570349067,
    "addedAt": 1794569929102,
    "lastSeenLiveAt": 1798678834005,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "leon_giralt",
@@ -64820,9 +64820,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794560108262,
    "lastSeenLiveAt": 0,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 10,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sangaytenzin035",
@@ -64904,9 +64904,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794560047998,
    "lastSeenLiveAt": 1795141760391,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "spinerboss6",
@@ -64966,10 +64966,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1797852002951,
    "addedAt": 1794559849221,
-   "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastSeenLiveAt": 1798891384311,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891414311
   },
   {
    "username": "hussein_chehab",
@@ -64988,9 +64988,9 @@
    "lastWatchedAt": 1798891156841,
    "addedAt": 1794559849221,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "monsta.mtf",
@@ -65807,9 +65807,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794558625622,
    "lastSeenLiveAt": 1798350631199,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "zoza84507",
@@ -66059,9 +66059,9 @@
    "lastWatchedAt": 1795000576872,
    "addedAt": 1794557967647,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "oneforteen14",
@@ -67781,9 +67781,9 @@
    "lastWatchedAt": 1798888689537,
    "addedAt": 1794554918248,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ailin.jumanazarovna",
@@ -72338,9 +72338,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794548093460,
    "lastSeenLiveAt": 1797280470284,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kaflepuja55",
@@ -75551,9 +75551,9 @@
    "lastWatchedAt": 1794542658748,
    "addedAt": 1794542183093,
    "lastSeenLiveAt": 1798281638764,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "raelynn.xo1",
@@ -75656,9 +75656,9 @@
    "lastWatchedAt": 1797828538958,
    "addedAt": 1794542021433,
    "lastSeenLiveAt": 1798350097037,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "homseababa",
@@ -76202,9 +76202,9 @@
    "lastWatchedAt": 1798890917455,
    "addedAt": 1794539900321,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "m.u.n.a123",
@@ -77126,9 +77126,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794536939297,
    "lastSeenLiveAt": 1795319874800,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "shabanajan051",
@@ -77378,9 +77378,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794536289067,
    "lastSeenLiveAt": 1795999693843,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "greca99",
@@ -78302,9 +78302,9 @@
    "lastWatchedAt": 1798510108861,
    "addedAt": 1794530073224,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "luigi130302",
@@ -80129,9 +80129,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794526360283,
    "lastSeenLiveAt": 1795382484291,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "yana_rezerv1",
@@ -87676,22 +87676,22 @@
    "username": "neatlanta7",
    "country": "BY",
    "source": "discovery",
-   "roomId": "7709942933098105618",
-   "roomIdAt": 1795115096554,
+   "roomId": "7726142414104136449",
+   "roomIdAt": 1798891414322,
    "roomIdMiss": 0,
-   "boxEvents": 0,
-   "boxCoinSum": 0,
-   "boxCoinsSeen": 0,
-   "boxSharedSum": 0,
-   "boxSharedSeen": 0,
-   "firstBoxAt": 0,
-   "lastBoxAt": 0,
-   "lastWatchedAt": 1795115096554,
+   "boxEvents": 1,
+   "boxCoinSum": 737,
+   "boxCoinsSeen": 1,
+   "boxSharedSum": 500,
+   "boxSharedSeen": 1,
+   "firstBoxAt": 1798891468539,
+   "lastBoxAt": 1798891468539,
+   "lastWatchedAt": 1798891414322,
    "addedAt": 1794510352991,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "newchic13",
@@ -89348,9 +89348,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794506646047,
    "lastSeenLiveAt": 1796587246911,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "linh_an2",
@@ -90805,22 +90805,22 @@
    "username": "sonamchoden3386",
    "country": "MV",
    "source": "discovery",
-   "roomId": "7725055492359211797",
-   "roomIdAt": 1798630310746,
+   "roomId": "7726148954585598772",
+   "roomIdAt": 1798891273735,
    "roomIdMiss": 0,
-   "boxEvents": 1,
-   "boxCoinSum": 0,
-   "boxCoinsSeen": 0,
-   "boxSharedSum": 0,
-   "boxSharedSeen": 0,
-   "firstBoxAt": 0,
-   "lastBoxAt": 1794499780293,
-   "lastWatchedAt": 1798630310746,
+   "boxEvents": 2,
+   "boxCoinSum": 136,
+   "boxCoinsSeen": 1,
+   "boxSharedSum": 97,
+   "boxSharedSeen": 1,
+   "firstBoxAt": 1798891388098,
+   "lastBoxAt": 1798891388098,
+   "lastWatchedAt": 1798891273736,
    "addedAt": 1794499507786,
    "lastSeenLiveAt": 1798890037168,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tom197811.66",
@@ -91595,9 +91595,9 @@
    "lastWatchedAt": 1798887552351,
    "addedAt": 1794497745431,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "bloodsisters009",
@@ -92897,9 +92897,9 @@
    "lastWatchedAt": 1794495222498,
    "addedAt": 1794494702271,
    "lastSeenLiveAt": 1798890574714,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "__ms._hotter_than_hell__",
@@ -94577,9 +94577,9 @@
    "lastWatchedAt": 1794491901796,
    "addedAt": 1794491825215,
    "lastSeenLiveAt": 1798891114820,
-   "lastPollAt": 1798891114820,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144820
+   "nextPollAt": 1798891504311
   },
   {
    "username": "glennobriendesign",
@@ -95963,9 +95963,9 @@
    "lastWatchedAt": 1797828779734,
    "addedAt": 1794460792359,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "campos34344",
@@ -96005,9 +96005,9 @@
    "lastWatchedAt": 1794467058985,
    "addedAt": 1794460673204,
    "lastSeenLiveAt": 1798865177633,
-   "lastPollAt": 1798889499669,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 2,
-   "nextPollAt": 1798891299669
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sadaampalang",
@@ -96782,9 +96782,9 @@
    "lastWatchedAt": 1794465883883,
    "addedAt": 1794459700258,
    "lastSeenLiveAt": 1798069998577,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 11,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ax4patron",
@@ -101633,9 +101633,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794446855618,
    "lastSeenLiveAt": 1794692659869,
-   "lastPollAt": 1798660825661,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798891225661
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nataliia_hrytsenko",
@@ -102011,9 +102011,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794445919359,
    "lastSeenLiveAt": 1794445985470,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "karim_asylbekov_",
@@ -102095,9 +102095,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794445761960,
    "lastSeenLiveAt": 0,
-   "lastPollAt": 1798749392111,
+   "lastPollAt": 1798891384310,
    "offlineChecks": 12,
-   "nextPollAt": 1798979792111
+   "nextPollAt": 1799121784310
   },
   {
    "username": "jennie57017",
@@ -103292,9 +103292,9 @@
    "lastWatchedAt": 1794469993636,
    "addedAt": 1794443812046,
    "lastSeenLiveAt": 1797161528485,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "celidjefqda",
@@ -103355,9 +103355,9 @@
    "lastWatchedAt": 1794444154995,
    "addedAt": 1794443812046,
    "lastSeenLiveAt": 1795048256897,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "oakie310",
@@ -103943,9 +103943,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794443105309,
    "lastSeenLiveAt": 1794943686273,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "thatsbekir__",
@@ -104006,9 +104006,9 @@
    "lastWatchedAt": 1796656978203,
    "addedAt": 1794442976818,
    "lastSeenLiveAt": 1797288796404,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "badbowale",
@@ -104174,9 +104174,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794442713336,
    "lastSeenLiveAt": 1796862198773,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mariomoneda",
@@ -104279,9 +104279,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794442713336,
    "lastSeenLiveAt": 1797619821929,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "bally_gjoniblack",
@@ -104384,9 +104384,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794442419013,
    "lastSeenLiveAt": 1796659536273,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kikaaa_66",
@@ -105119,9 +105119,9 @@
    "lastWatchedAt": 1797549530414,
    "addedAt": 1794441578708,
    "lastSeenLiveAt": 1798329668204,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "zuxra21_01",
@@ -105455,9 +105455,9 @@
    "lastWatchedAt": 1796519437258,
    "addedAt": 1794441134610,
    "lastSeenLiveAt": 1798853148752,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dinaosipyan",
@@ -105623,9 +105623,9 @@
    "lastWatchedAt": 1797814621916,
    "addedAt": 1794440978786,
    "lastSeenLiveAt": 1798331736818,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "andreeadiaconud",
@@ -105644,9 +105644,9 @@
    "lastWatchedAt": 1794977678954,
    "addedAt": 1794440978786,
    "lastSeenLiveAt": 1798858930969,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 3,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "bebs.makuta",
@@ -105707,9 +105707,9 @@
    "lastWatchedAt": 1797452935249,
    "addedAt": 1794440835469,
    "lastSeenLiveAt": 1798854521997,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ariiane.daaa",
@@ -105728,9 +105728,9 @@
    "lastWatchedAt": 1798599814372,
    "addedAt": 1794440835469,
    "lastSeenLiveAt": 1798683443171,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "naniskevich15",
@@ -105791,9 +105791,9 @@
    "lastWatchedAt": 1797852385041,
    "addedAt": 1794440835469,
    "lastSeenLiveAt": 1798667391076,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "__sevil__09",
@@ -105812,9 +105812,9 @@
    "lastWatchedAt": 1798841491554,
    "addedAt": 1794440835469,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nabulime766",
@@ -106337,9 +106337,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794440253467,
    "lastSeenLiveAt": 1798854795510,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "blooming.girl._.25",
@@ -106421,9 +106421,9 @@
    "lastWatchedAt": 1798593332727,
    "addedAt": 1794440253467,
    "lastSeenLiveAt": 1798853701779,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "realbobby00",
@@ -106547,9 +106547,9 @@
    "lastWatchedAt": 1794440307126,
    "addedAt": 1794440109476,
    "lastSeenLiveAt": 1798757692240,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "yanni.stream",
@@ -106673,9 +106673,9 @@
    "lastWatchedAt": 1794447833737,
    "addedAt": 1794439964176,
    "lastSeenLiveAt": 1798685909525,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "xx...dada...xx",
@@ -106694,9 +106694,9 @@
    "lastWatchedAt": 1794439993023,
    "addedAt": 1794439964176,
    "lastSeenLiveAt": 1798834770476,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_2willzz_",
@@ -106820,9 +106820,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794435331421,
    "lastSeenLiveAt": 1798670044032,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "akma_millionoova",
@@ -106925,9 +106925,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794435220500,
    "lastSeenLiveAt": 1795382484291,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "arbesaa.gj",
@@ -107240,9 +107240,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794434997442,
    "lastSeenLiveAt": 1798686455725,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "the_official_haniya",
@@ -107324,9 +107324,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794434997442,
    "lastSeenLiveAt": 1796013287382,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "anaiskaira",
@@ -107555,9 +107555,9 @@
    "lastWatchedAt": 1798681621060,
    "addedAt": 1794434763469,
    "lastSeenLiveAt": 1798852599052,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mauryyofficial",
@@ -107597,9 +107597,9 @@
    "lastWatchedAt": 1797984948629,
    "addedAt": 1794434524808,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "monamonalyssa1",
@@ -107786,9 +107786,9 @@
    "lastWatchedAt": 1796081955133,
    "addedAt": 1794434298981,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "duostreams",
@@ -107807,9 +107807,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794434298981,
    "lastSeenLiveAt": 1798833946170,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "florcervantestorres7",
@@ -107912,9 +107912,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794433961919,
    "lastSeenLiveAt": 1798853976538,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "otee2391d2m",
@@ -107933,9 +107933,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794433961919,
    "lastSeenLiveAt": 1794440017184,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "fondenteviola",
@@ -108059,9 +108059,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794433626745,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rida1fatimalive",
@@ -108143,9 +108143,9 @@
    "lastWatchedAt": 1795883713688,
    "addedAt": 1794433515424,
    "lastSeenLiveAt": 1798852874310,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "emiifco",
@@ -108248,9 +108248,9 @@
    "lastWatchedAt": 1798630872829,
    "addedAt": 1794433515424,
    "lastSeenLiveAt": 1798890574714,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dobr_karapaiym",
@@ -108290,9 +108290,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794433403750,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "slayyevill",
@@ -108374,9 +108374,9 @@
    "lastWatchedAt": 1795107335840,
    "addedAt": 1794433182021,
    "lastSeenLiveAt": 1797282136197,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "shohagdrz002",
@@ -108773,9 +108773,9 @@
    "lastWatchedAt": 1798504722913,
    "addedAt": 1794432741513,
    "lastSeenLiveAt": 1798669783253,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "big_girlanastasia",
@@ -108899,9 +108899,9 @@
    "lastWatchedAt": 1795307477519,
    "addedAt": 1794432520404,
    "lastSeenLiveAt": 1798854795510,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "natalagata10",
@@ -108941,9 +108941,9 @@
    "lastWatchedAt": 1794439968908,
    "addedAt": 1794432409549,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ibskais",
@@ -108962,9 +108962,9 @@
    "lastWatchedAt": 1797539183707,
    "addedAt": 1794432409549,
    "lastSeenLiveAt": 1798836919340,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "valentiniro",
@@ -109025,9 +109025,9 @@
    "lastWatchedAt": 1796385662801,
    "addedAt": 1794432297136,
    "lastSeenLiveAt": 1798666343574,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "didatheboy",
@@ -109172,9 +109172,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794432187650,
    "lastSeenLiveAt": 1798837979969,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "khalto.drii",
@@ -109193,9 +109193,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794432187650,
    "lastSeenLiveAt": 1798837979969,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "iamdiogosantos",
@@ -109214,9 +109214,9 @@
    "lastWatchedAt": 1795118345397,
    "addedAt": 1794432077586,
    "lastSeenLiveAt": 1798669521272,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rasimbaba001",
@@ -109277,9 +109277,9 @@
    "lastWatchedAt": 1795005182030,
    "addedAt": 1794432077586,
    "lastSeenLiveAt": 1798888960173,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "regatedigital",
@@ -109319,9 +109319,9 @@
    "lastWatchedAt": 1796860116542,
    "addedAt": 1794431966659,
    "lastSeenLiveAt": 1798680456713,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "king.alasow",
@@ -109340,9 +109340,9 @@
    "lastWatchedAt": 1798755006076,
    "addedAt": 1794431858583,
    "lastSeenLiveAt": 1798854249138,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dark.angel.0112",
@@ -109403,9 +109403,9 @@
    "lastWatchedAt": 1798059906004,
    "addedAt": 1794431750133,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "fredisterrer_",
@@ -109508,9 +109508,9 @@
    "lastWatchedAt": 1794940075952,
    "addedAt": 1794431640286,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "1unstoppable07",
@@ -109634,9 +109634,9 @@
    "lastWatchedAt": 1795785531019,
    "addedAt": 1794431424515,
    "lastSeenLiveAt": 1798775939825,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mistera826",
@@ -109907,9 +109907,9 @@
    "lastWatchedAt": 1794970708395,
    "addedAt": 1794430866572,
    "lastSeenLiveAt": 1798853976538,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "alizey786664",
@@ -109970,9 +109970,9 @@
    "lastWatchedAt": 1798340719689,
    "addedAt": 1794430866572,
    "lastSeenLiveAt": 1798831256246,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_itz.sexy.cutie_",
@@ -110096,9 +110096,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794430649758,
    "lastSeenLiveAt": 1795322338043,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "saveliyadamian",
@@ -110117,9 +110117,9 @@
    "lastWatchedAt": 1796583008778,
    "addedAt": 1794430649758,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "forever_mir",
@@ -110159,9 +110159,9 @@
    "lastWatchedAt": 1798771249140,
    "addedAt": 1794430537647,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "gerd_du_te",
@@ -110201,9 +110201,9 @@
    "lastWatchedAt": 1794946047932,
    "addedAt": 1794430537647,
    "lastSeenLiveAt": 1798686714110,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mala.julka.sefka",
@@ -110264,9 +110264,9 @@
    "lastWatchedAt": 1797859589152,
    "addedAt": 1794430430608,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "watermelonlycheess",
@@ -110390,9 +110390,9 @@
    "lastWatchedAt": 1794873142917,
    "addedAt": 1794430215120,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sydyk1984",
@@ -110432,9 +110432,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794430107385,
    "lastSeenLiveAt": 1795213471183,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "filipina_nurserosie",
@@ -110453,9 +110453,9 @@
    "lastWatchedAt": 1797460984732,
    "addedAt": 1794430107385,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nepeceull",
@@ -110558,9 +110558,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794429998434,
    "lastSeenLiveAt": 1798839048165,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "yerelysleal",
@@ -110600,9 +110600,9 @@
    "lastWatchedAt": 1797282380995,
    "addedAt": 1794429890981,
    "lastSeenLiveAt": 1797288516418,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "abejannatt",
@@ -110663,9 +110663,9 @@
    "lastWatchedAt": 1794470398200,
    "addedAt": 1794429783732,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_.jazis._",
@@ -110936,9 +110936,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794429343539,
    "lastSeenLiveAt": 1798815509819,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "familialacruz",
@@ -111041,9 +111041,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794429236739,
    "lastSeenLiveAt": 1794941634120,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "phonegadzz",
@@ -111104,9 +111104,9 @@
    "lastWatchedAt": 1798887849582,
    "addedAt": 1794429128655,
    "lastSeenLiveAt": 1798889229145,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sn__balu",
@@ -111125,9 +111125,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794429128655,
    "lastSeenLiveAt": 1798771648049,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "nicklaselli",
@@ -111167,9 +111167,9 @@
    "lastWatchedAt": 1798600718426,
    "addedAt": 1794429019868,
    "lastSeenLiveAt": 1798667917140,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "agula_live",
@@ -111209,9 +111209,9 @@
    "lastWatchedAt": 1798830688246,
    "addedAt": 1794429019868,
    "lastSeenLiveAt": 1798832876269,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mikee2135",
@@ -111503,9 +111503,9 @@
    "lastWatchedAt": 1795389699776,
    "addedAt": 1794428591478,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "miesucecndf",
@@ -111629,9 +111629,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794428485508,
    "lastSeenLiveAt": 1798765180401,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "za3em277",
@@ -111755,9 +111755,9 @@
    "lastWatchedAt": 1798678945635,
    "addedAt": 1794428271818,
    "lastSeenLiveAt": 1798853701779,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "oiprincipe7",
@@ -111965,9 +111965,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794428058276,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "raulbazanm",
@@ -112532,9 +112532,9 @@
    "lastWatchedAt": 1798766024752,
    "addedAt": 1794426975402,
    "lastSeenLiveAt": 1798834770476,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "comendador_00",
@@ -112826,9 +112826,9 @@
    "lastWatchedAt": 1798842897945,
    "addedAt": 1794426655269,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rarko10",
@@ -112931,9 +112931,9 @@
    "lastWatchedAt": 1794434522915,
    "addedAt": 1794426549359,
    "lastSeenLiveAt": 1798757692240,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "donaonca.00_",
@@ -113078,9 +113078,9 @@
    "lastWatchedAt": 1794434693865,
    "addedAt": 1794426230302,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sh1en1112",
@@ -113099,9 +113099,9 @@
    "lastWatchedAt": 1794426395554,
    "addedAt": 1794426230302,
    "lastSeenLiveAt": 1798685909525,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "elichekzwerat",
@@ -113204,9 +113204,9 @@
    "lastWatchedAt": 1794425806099,
    "addedAt": 1794425788616,
    "lastSeenLiveAt": 1798833145481,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": ".miro.se",
@@ -113351,9 +113351,9 @@
    "lastWatchedAt": 1798668249235,
    "addedAt": 1794425740358,
    "lastSeenLiveAt": 1798670044033,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kavita_029",
@@ -113372,9 +113372,9 @@
    "lastWatchedAt": 1794430472209,
    "addedAt": 1794425740358,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "missdollah2",
@@ -113435,9 +113435,9 @@
    "lastWatchedAt": 1794426353419,
    "addedAt": 1794425740358,
    "lastSeenLiveAt": 1798831795545,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "oussamaelfatmii",
@@ -113561,9 +113561,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794425529735,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sinan.dst",
@@ -113582,9 +113582,9 @@
    "lastWatchedAt": 1794580159835,
    "addedAt": 1794425529735,
    "lastSeenLiveAt": 1798766802091,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "violetonlive",
@@ -113812,10 +113812,10 @@
    "lastBoxAt": 0,
    "lastWatchedAt": 1794430550878,
    "addedAt": 1794425106022,
-   "lastSeenLiveAt": 1798832606894,
-   "lastPollAt": 1798890574714,
-   "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "lastSeenLiveAt": 1798891384311,
+   "lastPollAt": 1798891384311,
+   "offlineChecks": 0,
+   "nextPollAt": 1798891414311
   },
   {
    "username": "nana.skandar",
@@ -113855,9 +113855,9 @@
    "lastWatchedAt": 1794516763039,
    "addedAt": 1794425106022,
    "lastSeenLiveAt": 1798836112823,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "reve.nocturne_xo",
@@ -113939,9 +113939,9 @@
    "lastWatchedAt": 1798747935194,
    "addedAt": 1794425000997,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "cbgabi_",
@@ -113981,9 +113981,9 @@
    "lastWatchedAt": 1798656972533,
    "addedAt": 1794425000997,
    "lastSeenLiveAt": 1798834770476,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "deathsoul604",
@@ -114065,9 +114065,9 @@
    "lastWatchedAt": 1795389658363,
    "addedAt": 1794424896554,
    "lastSeenLiveAt": 1798667129757,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dina_qaytdi",
@@ -114149,9 +114149,9 @@
    "lastWatchedAt": 1794424803050,
    "addedAt": 1794424777049,
    "lastSeenLiveAt": 1798837188093,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dragonso197",
@@ -114296,9 +114296,9 @@
    "lastWatchedAt": 1794430369245,
    "addedAt": 1794424405220,
    "lastSeenLiveAt": 1798667917140,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mount.blessing",
@@ -114422,9 +114422,9 @@
    "lastWatchedAt": 1794426113305,
    "addedAt": 1794424054922,
    "lastSeenLiveAt": 1798690505117,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "smmerffik",
@@ -114569,9 +114569,9 @@
    "lastWatchedAt": 1794430196701,
    "addedAt": 1794423845216,
    "lastSeenLiveAt": 1798757692240,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "adhamtarek913",
@@ -114926,9 +114926,9 @@
    "lastWatchedAt": 1798245379740,
    "addedAt": 1794423522764,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "diba_ja",
@@ -114989,9 +114989,9 @@
    "lastWatchedAt": 1796000320890,
    "addedAt": 1794423411831,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "aloaloaloalo843",
@@ -115325,9 +115325,9 @@
    "lastWatchedAt": 1794424440756,
    "addedAt": 1794423095244,
    "lastSeenLiveAt": 1798835038533,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ginnabello1",
@@ -115472,9 +115472,9 @@
    "lastWatchedAt": 1795894254969,
    "addedAt": 1794422992991,
    "lastSeenLiveAt": 1798835575438,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "busca.mi_otra.cuenta",
@@ -115619,9 +115619,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794422888381,
    "lastSeenLiveAt": 1798667653629,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kamalthakurio8",
@@ -115661,9 +115661,9 @@
    "lastWatchedAt": 1794430123620,
    "addedAt": 1794422888381,
    "lastSeenLiveAt": 1798854521997,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "gatitoolanchano",
@@ -115787,9 +115787,9 @@
    "lastWatchedAt": 1798840683053,
    "addedAt": 1794422782293,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rafabuffalo",
@@ -115829,9 +115829,9 @@
    "lastWatchedAt": 1798834533421,
    "addedAt": 1794422680402,
    "lastSeenLiveAt": 1798837979969,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "neshee3",
@@ -115871,9 +115871,9 @@
    "lastWatchedAt": 1795894377486,
    "addedAt": 1794422680402,
    "lastSeenLiveAt": 1798804526133,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "toto14594",
@@ -115955,9 +115955,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794422576498,
    "lastSeenLiveAt": 1798669521272,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tobeli.cia",
@@ -116102,9 +116102,9 @@
    "lastWatchedAt": 1794430731529,
    "addedAt": 1794422469079,
    "lastSeenLiveAt": 1798678294092,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kirossaa",
@@ -116144,9 +116144,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794422469079,
    "lastSeenLiveAt": 1794424437019,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tohir_madrahimov",
@@ -116165,9 +116165,9 @@
    "lastWatchedAt": 1795845765190,
    "addedAt": 1794422367171,
    "lastSeenLiveAt": 1798890574714,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "d1_yc",
@@ -116249,9 +116249,9 @@
    "lastWatchedAt": 1798765441349,
    "addedAt": 1794422259351,
    "lastSeenLiveAt": 1798832606894,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "scorpiowolf11_11",
@@ -116291,9 +116291,9 @@
    "lastWatchedAt": 1794433786092,
    "addedAt": 1794422259351,
    "lastSeenLiveAt": 1798686455725,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "niknando",
@@ -116312,9 +116312,9 @@
    "lastWatchedAt": 1794789522969,
    "addedAt": 1794422259351,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kimi94kimi8",
@@ -116459,9 +116459,9 @@
    "lastWatchedAt": 1795003942589,
    "addedAt": 1794422151458,
    "lastSeenLiveAt": 1797783741984,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 11,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_.0527",
@@ -116543,9 +116543,9 @@
    "lastWatchedAt": 1798815598256,
    "addedAt": 1794422045219,
    "lastSeenLiveAt": 1798837457240,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "makh__music",
@@ -116585,9 +116585,9 @@
    "lastWatchedAt": 1798804740710,
    "addedAt": 1794421926744,
    "lastSeenLiveAt": 1798804526132,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "gogolidzea1",
@@ -116690,9 +116690,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794421926744,
    "lastSeenLiveAt": 1798331736818,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 9,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rikkyy_torres",
@@ -116837,9 +116837,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794421314286,
    "lastSeenLiveAt": 1796763253878,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "afrinakter__9",
@@ -116858,9 +116858,9 @@
    "lastWatchedAt": 1797622601687,
    "addedAt": 1794421082698,
    "lastSeenLiveAt": 1798835306996,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sonamsomsanselma",
@@ -116984,9 +116984,9 @@
    "lastWatchedAt": 1798642935106,
    "addedAt": 1794421082698,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "merikokokaia",
@@ -117173,9 +117173,9 @@
    "lastWatchedAt": 1796139050963,
    "addedAt": 1794420625128,
    "lastSeenLiveAt": 1798757692240,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rikichori916",
@@ -117194,9 +117194,9 @@
    "lastWatchedAt": 1794430105076,
    "addedAt": 1794420625128,
    "lastSeenLiveAt": 1798683986401,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "originalmumarich",
@@ -117362,9 +117362,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794420397374,
    "lastSeenLiveAt": 1798772184044,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "doabia77",
@@ -117425,9 +117425,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794420397374,
    "lastSeenLiveAt": 1798835843006,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "marcod56",
@@ -117551,9 +117551,9 @@
    "lastWatchedAt": 1794939082339,
    "addedAt": 1794420171948,
    "lastSeenLiveAt": 1798682628853,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_vegamaurii1",
@@ -117593,9 +117593,9 @@
    "lastWatchedAt": 1798688534828,
    "addedAt": 1794420171948,
    "lastSeenLiveAt": 1798767610498,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "kikialilbaddie",
@@ -117656,9 +117656,9 @@
    "lastWatchedAt": 1798053597130,
    "addedAt": 1794417278943,
    "lastSeenLiveAt": 1798836649315,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "imppxre",
@@ -117950,9 +117950,9 @@
    "lastWatchedAt": 1798510838226,
    "addedAt": 1794416519484,
    "lastSeenLiveAt": 1798668201644,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "c.chiang213_",
@@ -118412,9 +118412,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794415686191,
    "lastSeenLiveAt": 1798835306996,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "t_ripl_e",
@@ -118454,9 +118454,9 @@
    "lastWatchedAt": 1798891129460,
    "addedAt": 1794415485046,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "tpmblive",
@@ -118685,9 +118685,9 @@
    "lastWatchedAt": 1794434281242,
    "addedAt": 1794415086831,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "lesnycentenolive2",
@@ -118895,9 +118895,9 @@
    "lastWatchedAt": 1794512425969,
    "addedAt": 1794414689731,
    "lastSeenLiveAt": 1798770297722,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "z.rta1",
@@ -119399,9 +119399,9 @@
    "lastWatchedAt": 1795004573601,
    "addedAt": 1794414089813,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ahmedosta7",
@@ -119420,9 +119420,9 @@
    "lastWatchedAt": 1797855665324,
    "addedAt": 1794414089813,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "beau.meesseman",
@@ -119588,9 +119588,9 @@
    "lastWatchedAt": 1798890922176,
    "addedAt": 1794413690671,
    "lastSeenLiveAt": 1798890306314,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "hector.awm",
@@ -119672,9 +119672,9 @@
    "lastWatchedAt": 1798062637521,
    "addedAt": 1794413490796,
    "lastSeenLiveAt": 1798840660003,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jasurkucha07",
@@ -119882,9 +119882,9 @@
    "lastWatchedAt": 1795793788974,
    "addedAt": 1794413090226,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "_civic21",
@@ -120092,9 +120092,9 @@
    "lastWatchedAt": 1794420761981,
    "addedAt": 1794412698319,
    "lastSeenLiveAt": 1798815509819,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "so_amoiii",
@@ -120134,9 +120134,9 @@
    "lastWatchedAt": 1798034992839,
    "addedAt": 1794412503042,
    "lastSeenLiveAt": 1798853701779,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "zaferkalfaa",
@@ -120323,9 +120323,9 @@
    "lastWatchedAt": 1797599538846,
    "addedAt": 1794412112446,
    "lastSeenLiveAt": 1798666867909,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "arxigos_vs_tiktok",
@@ -120344,9 +120344,9 @@
    "lastWatchedAt": 1798837713904,
    "addedAt": 1794412112446,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "exceptionalbrian",
@@ -120365,9 +120365,9 @@
    "lastWatchedAt": 1798348300419,
    "addedAt": 1794411917234,
    "lastSeenLiveAt": 1798775137882,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "syr006",
@@ -120386,9 +120386,9 @@
    "lastWatchedAt": 1795107343211,
    "addedAt": 1794411917234,
    "lastSeenLiveAt": 1798890574714,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "singer.lalatran",
@@ -120491,9 +120491,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794411917234,
    "lastSeenLiveAt": 1796666889146,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "ladyfierys",
@@ -121289,9 +121289,9 @@
    "lastWatchedAt": 1796511068331,
    "addedAt": 1794410544403,
    "lastSeenLiveAt": 1798837714851,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "woninging0609",
@@ -121394,9 +121394,9 @@
    "lastWatchedAt": 1794430846956,
    "addedAt": 1794410159811,
    "lastSeenLiveAt": 1798665557916,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "als_wl__",
@@ -121562,9 +121562,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794409774736,
    "lastSeenLiveAt": 1798688080561,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "shanianoel408",
@@ -121667,9 +121667,9 @@
    "lastWatchedAt": 1798514369817,
    "addedAt": 1794409580773,
    "lastSeenLiveAt": 1798688080561,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mahmoudirzeek",
@@ -121709,9 +121709,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794409580773,
    "lastSeenLiveAt": 1795420470994,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "magda90___",
@@ -122045,9 +122045,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794408808094,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "shainabautista05",
@@ -122150,9 +122150,9 @@
    "lastWatchedAt": 1798292680170,
    "addedAt": 1794408611907,
    "lastSeenLiveAt": 1798835306996,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "moro_millonario._3r",
@@ -122360,9 +122360,9 @@
    "lastWatchedAt": 1798778240974,
    "addedAt": 1794408225842,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "jimijuuti",
@@ -122402,9 +122402,9 @@
    "lastWatchedAt": 1795418222081,
    "addedAt": 1794408026488,
    "lastSeenLiveAt": 1798888960174,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "dbl.176",
@@ -122507,9 +122507,9 @@
    "lastWatchedAt": 1798776052514,
    "addedAt": 1794408026488,
    "lastSeenLiveAt": 1798815509819,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "lifeisadance_official",
@@ -122633,9 +122633,9 @@
    "lastWatchedAt": 1794434359865,
    "addedAt": 1794407616941,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "zwambeezayyy",
@@ -122696,9 +122696,9 @@
    "lastWatchedAt": 1798351845686,
    "addedAt": 1794407616941,
    "lastSeenLiveAt": 1798778624904,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "bb.oo.mm",
@@ -122738,9 +122738,9 @@
    "lastWatchedAt": 1798840147972,
    "addedAt": 1794407411111,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "diavip0612",
@@ -122780,9 +122780,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794407411111,
    "lastSeenLiveAt": 1796610767531,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "silkewomen",
@@ -122885,9 +122885,9 @@
    "lastWatchedAt": 1794407525271,
    "addedAt": 1794407000265,
    "lastSeenLiveAt": 1798835306996,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "7.labobo2",
@@ -123032,9 +123032,9 @@
    "lastWatchedAt": 1794408231213,
    "addedAt": 1794406799939,
    "lastSeenLiveAt": 1798834500008,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "hihoha.2gd",
@@ -123431,9 +123431,9 @@
    "lastWatchedAt": 1794406508327,
    "addedAt": 1794406196055,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "lenni_no1",
@@ -123452,9 +123452,9 @@
    "lastWatchedAt": 1794426314371,
    "addedAt": 1794406196055,
    "lastSeenLiveAt": 1798765725023,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sheroz.boboev",
@@ -123494,9 +123494,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794406196055,
    "lastSeenLiveAt": 1796139092303,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "raylive0126",
@@ -123662,9 +123662,9 @@
    "lastWatchedAt": 1794576509373,
    "addedAt": 1794405577742,
    "lastSeenLiveAt": 1798669521272,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "offline6748474",
@@ -123704,9 +123704,9 @@
    "lastWatchedAt": 1795110938380,
    "addedAt": 1794405577742,
    "lastSeenLiveAt": 1798832606894,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "isahernandez111",
@@ -123725,9 +123725,9 @@
    "lastWatchedAt": 1795177163165,
    "addedAt": 1794405577742,
    "lastSeenLiveAt": 1798665819136,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "farzona_77",
@@ -123809,9 +123809,9 @@
    "lastWatchedAt": 1794943015068,
    "addedAt": 1794405577742,
    "lastSeenLiveAt": 1798854795511,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "gugudan42",
@@ -124082,9 +124082,9 @@
    "lastWatchedAt": 1795751791617,
    "addedAt": 1794404759279,
    "lastSeenLiveAt": 1798853148752,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mixzy1314",
@@ -124124,9 +124124,9 @@
    "lastWatchedAt": 1794405090502,
    "addedAt": 1794404759279,
    "lastSeenLiveAt": 1798889499669,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "arzum904",
@@ -124208,9 +124208,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794404559940,
    "lastSeenLiveAt": 1798838522609,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "its__mymin",
@@ -124321,8 +124321,8 @@
    "username": "elmahazoury",
    "country": "ME",
    "source": "discovery",
-   "roomId": "7706874446401374996",
-   "roomIdAt": 1794404368570,
+   "roomId": "7726154722213677825",
+   "roomIdAt": 1798891434332,
    "roomIdMiss": 0,
    "boxEvents": 0,
    "boxCoinSum": 0,
@@ -124331,12 +124331,12 @@
    "boxSharedSeen": 0,
    "firstBoxAt": 0,
    "lastBoxAt": 0,
-   "lastWatchedAt": 1794404371301,
+   "lastWatchedAt": 1798891434333,
    "addedAt": 1794404363493,
    "lastSeenLiveAt": 1798890574714,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "sheeshable016",
@@ -124607,9 +124607,9 @@
    "lastWatchedAt": 1794404273394,
    "addedAt": 1794404167311,
    "lastSeenLiveAt": 1798888690925,
-   "lastPollAt": 1798891114819,
-   "offlineChecks": 0,
-   "nextPollAt": 1798891234819
+   "lastPollAt": 1798891384311,
+   "offlineChecks": 1,
+   "nextPollAt": 1798892284311
   },
   {
    "username": "karolina6kk",
@@ -124775,9 +124775,9 @@
    "lastWatchedAt": 1794409008326,
    "addedAt": 1794403972221,
    "lastSeenLiveAt": 1798815509819,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "user4986393054011",
@@ -124796,9 +124796,9 @@
    "lastWatchedAt": 1794466067265,
    "addedAt": 1794403972221,
    "lastSeenLiveAt": 1798834770476,
-   "lastPollAt": 1798890574715,
-   "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "lastPollAt": 1798891384311,
+   "offlineChecks": 6,
+   "nextPollAt": 1798920184311
   },
   {
    "username": "miguelbenitezmolinas463",
@@ -124880,9 +124880,9 @@
    "lastWatchedAt": 0,
    "addedAt": 1794403775224,
    "lastSeenLiveAt": 1795350815609,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "lucyxia666",
@@ -124943,9 +124943,9 @@
    "lastWatchedAt": 1798678023985,
    "addedAt": 1794403775224,
    "lastSeenLiveAt": 1798757692240,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 6,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "yur.1112_",
@@ -125090,9 +125090,9 @@
    "lastWatchedAt": 1794434381692,
    "addedAt": 1794348118710,
    "lastSeenLiveAt": 1798843884879,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 4,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "mettyekaa_",
@@ -125111,9 +125111,9 @@
    "lastWatchedAt": 1794430287685,
    "addedAt": 1794348118710,
    "lastSeenLiveAt": 1798839318513,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "chenxi0915",
@@ -125237,9 +125237,9 @@
    "lastWatchedAt": 1794416115503,
    "addedAt": 1794328298669,
    "lastSeenLiveAt": 1798804526133,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798891234819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "abduraxmon_mavlonov",
@@ -125258,9 +125258,9 @@
    "lastWatchedAt": 1798660197757,
    "addedAt": 1794328298669,
    "lastSeenLiveAt": 1798668462399,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 7,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "vanha_1626",
@@ -125888,9 +125888,9 @@
    "lastWatchedAt": 1797956757945,
    "addedAt": 1794327827506,
    "lastSeenLiveAt": 1798830436754,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "elsegundodefrancomejia",
@@ -126140,9 +126140,9 @@
    "lastWatchedAt": 1795414022052,
    "addedAt": 1794327577410,
    "lastSeenLiveAt": 1798891114819,
-   "lastPollAt": 1798891114819,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 0,
-   "nextPollAt": 1798891144819
+   "nextPollAt": 1798891504311
   },
   {
    "username": "rosalia.camacho82",
@@ -126287,9 +126287,9 @@
    "lastWatchedAt": 1798396463972,
    "addedAt": 1794327577410,
    "lastSeenLiveAt": 1798839318513,
-   "lastPollAt": 1798890574715,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 5,
-   "nextPollAt": 1798890694715
+   "nextPollAt": 1798891504311
   },
   {
    "username": "zulal",
@@ -126371,9 +126371,9 @@
    "lastWatchedAt": 0,
    "addedAt": 0,
    "lastSeenLiveAt": 0,
-   "lastPollAt": 1798890574714,
+   "lastPollAt": 1798891384311,
    "offlineChecks": 12,
-   "nextPollAt": 1798890694714
+   "nextPollAt": 1798891504311
   },
   {
    "username": "emredgn",
