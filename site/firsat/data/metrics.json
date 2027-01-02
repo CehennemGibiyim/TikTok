@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T01:29:34.664Z",
+  "generatedAt": "2027-01-02T08:22:27.376Z",
   "source": {
-    "commits": 6522,
-    "parsed": 6510,
+    "commits": 6562,
+    "parsed": 6550,
     "failed": 12,
     "comparedRuns": 155
   },
@@ -836,16 +836,16 @@
         "watchSec": 7200
       },
       "profile": "agresif",
-      "attempts": 25,
-      "ok": 18,
-      "watching": 7,
-      "boxes": 6,
-      "boxCoins": 2626,
-      "hours": 0.38,
-      "boxesPer100": 24,
-      "boxesPerHour": 15.7,
-      "boxesPerSession": 0.33,
-      "short": true
+      "attempts": 99,
+      "ok": 83,
+      "watching": 12,
+      "boxes": 106,
+      "boxCoins": 16127,
+      "hours": 3.8,
+      "boxesPer100": 107.07,
+      "boxesPerHour": 27.9,
+      "boxesPerSession": 1.28,
+      "short": false
     }
   ],
   "groups": [
@@ -853,14 +853,14 @@
       "name": "agresif | ara 2000ms, dk 4, oran 0.1, oda 12",
       "profile": "agresif",
       "runs": 123,
-      "attempts": 8477,
-      "ok": 7107,
+      "attempts": 8551,
+      "ok": 7172,
       "okRate": 84,
-      "boxes": 7873,
-      "boxCoins": 914919,
-      "boxesPer100": 92.87,
+      "boxes": 7973,
+      "boxCoins": 928420,
+      "boxesPer100": 93.24,
       "boxesPerOk": 1.11,
-      "boxesPerHour": 17.1,
+      "boxesPerHour": 17.2,
       "avgWatching": 7.8
     },
     {
@@ -936,30 +936,10 @@
   ],
   "hourly": {
     "commits": 400,
-    "boxes": 1498,
-    "hours": 51,
-    "avgPerHour": 29.4,
+    "boxes": 1508,
+    "hours": 49,
+    "avgPerHour": 30.8,
     "buckets": [
-      {
-        "hour": "2026-12-29T11",
-        "count": 17
-      },
-      {
-        "hour": "2026-12-29T12",
-        "count": 33
-      },
-      {
-        "hour": "2026-12-29T13",
-        "count": 32
-      },
-      {
-        "hour": "2026-12-29T14",
-        "count": 4
-      },
-      {
-        "hour": "2026-12-29T15",
-        "count": 2
-      },
       {
         "hour": "2026-12-29T19",
         "count": 4
@@ -1142,7 +1122,19 @@
       },
       {
         "hour": "2027-01-02T01",
-        "count": 8
+        "count": 15
+      },
+      {
+        "hour": "2027-01-02T02",
+        "count": 23
+      },
+      {
+        "hour": "2027-01-02T03",
+        "count": 31
+      },
+      {
+        "hour": "2027-01-02T04",
+        "count": 37
       }
     ]
   }
